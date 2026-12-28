@@ -1,4 +1,4 @@
-const CACHE = 'hsk-v1';
+const CACHE = 'hsk-v2';
 const SHELL = ['./', './index.html', './app.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
 
 self.addEventListener('install', (event) => {
@@ -9,16 +9,17 @@ self.addEventListener('activate', (event) => {
     event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
+// Network first, so a new deploy reaches the device on the next visit; the cache answers when offline.
 self.addEventListener('fetch', (event) => {
     const request = event.request;
     if (request.method !== 'GET') return;
     const url = new URL(request.url);
     if (url.origin !== location.origin) return; // books, videos, Drive: leave them to the network
     event.respondWith(
-        caches.match(request).then((hit) => hit || fetch(request).then((response) => {
+        fetch(request).then((response) => {
             const copy = response.clone();
             caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
             return response;
-        }).catch(() => caches.match('./index.html')))
+        }).catch(() => caches.match(request).then((hit) => hit || caches.match('./index.html')))
     );
 });
