@@ -2,7 +2,6 @@
  "category": "net",
  "note": "Chinese chat codes: number homophones, pinyin-initial abbreviations and chat conventions. Every entry was checked against the listed source page; nothing here comes from memory. 521, 587, awsl, nsdd, u1s1, tcl, dbq, yyds and 绝了 carry a second reading, given in \"alt\". Entries with \"dated\": true are old internet forms - recognise them, do not type them. \"region\": \"tw\" marks forms recorded in Taiwan's Ministry of Education slang list, not mainland usage. \"register\" is safe (anyone) / friends (friends only) / rude (do not use with strangers); register_ar is the same for display in Arabic.",
  "register_legend": {
-  "safe": "آمن مع أي حد",
   "friends": "مع الأصحاب بس",
   "rude": "قليل الأدب"
  },
@@ -19,7 +18,7 @@
    "verified": true,
    "source": "https://numbersinchinese.com/number-slang/",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -34,7 +33,7 @@
    "verified": true,
    "source": "https://www.cnblogs.com/chenjian/p/15547202.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "alt": "قراءة تانية: 我爱你 (wǒ ài nǐ) — أحبك"
   },
@@ -50,7 +49,7 @@
    "verified": true,
    "source": "https://numbersinchinese.com/number-slang/",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -65,7 +64,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -80,7 +79,7 @@
    "verified": true,
    "source": "https://numbersinchinese.com/number-slang/",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -96,7 +95,7 @@
    "verified": true,
    "source": "https://dengdeng.app/blog/chinese-number-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -112,7 +111,7 @@
    "verified": true,
    "source": "https://numbersinchinese.com/number-slang/",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -127,7 +126,7 @@
    "verified": true,
    "source": "https://dengdeng.app/blog/chinese-number-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -142,7 +141,7 @@
    "verified": true,
    "source": "https://numbersinchinese.com/number-slang/",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -157,7 +156,7 @@
    "verified": true,
    "source": "https://dengdeng.app/blog/chinese-number-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -172,7 +171,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -219,7 +218,7 @@
    "verified": true,
    "source": "https://dengdeng.app/blog/chinese-number-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -234,7 +233,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -250,7 +249,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -280,7 +279,7 @@
    "verified": true,
    "source": "https://numbersinchinese.com/number-slang/",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -295,7 +294,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -311,7 +310,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -327,7 +326,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -342,7 +341,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -357,7 +356,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number"
   },
   {
@@ -387,7 +386,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -403,7 +402,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -419,7 +418,7 @@
    "verified": true,
    "source": "https://www.cnblogs.com/chenjian/p/15547202.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -451,7 +450,7 @@
    "verified": true,
    "source": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/NEWPHR/num.htm?open=",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true,
    "region": "tw"
@@ -468,7 +467,7 @@
    "verified": true,
    "source": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/NEWPHR/num.htm?open=",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -484,7 +483,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -500,7 +499,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true,
    "alt": "V587 = 威武霸气 (wēiwǔ bàqì) — قوة وهيبة"
@@ -517,7 +516,7 @@
    "verified": true,
    "source": "https://www.cnblogs.com/chenjian/p/15547202.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -533,7 +532,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -549,7 +548,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/%E6%95%B0%E5%AD%97%E8%B0%90%E9%9F%B3/757392",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true
   },
@@ -565,7 +564,7 @@
    "verified": true,
    "source": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/NEWPHR/num.htm?open=",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true,
    "region": "tw"
@@ -582,7 +581,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters",
    "alt": "هزار: 永远单身 — عازب للأبد"
   },
@@ -598,7 +597,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -630,7 +629,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters",
    "alt": "قراءة تانية: 你是弟弟 — إنت لسه صغير"
   },
@@ -646,7 +645,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters",
    "alt": "نفس المعنى مكتوب yysy"
   },
@@ -662,7 +661,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -692,7 +691,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -782,7 +781,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters",
    "alt": "في الألعاب: double kill"
   },
@@ -798,7 +797,7 @@
    "verified": true,
    "source": "https://zh.moegirl.org.cn/%E7%BC%A9%E5%86%99%E6%A2%97",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -813,7 +812,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -828,7 +827,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -858,7 +857,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -873,7 +872,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -888,7 +887,7 @@
    "verified": true,
    "source": "https://baike.baidu.com/item/TCL/50424896",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters",
    "alt": "قراءة تانية: 太菜了 (tài cài le) — ضعيف في اللعب"
   },
@@ -919,7 +918,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -1009,7 +1008,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -1054,7 +1053,7 @@
    "verified": true,
    "source": "https://zh.moegirl.org.cn/%E7%BC%A9%E5%86%99%E6%A2%97",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "letters"
   },
   {
@@ -1099,7 +1098,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1144,7 +1143,7 @@
    "verified": true,
    "source": "https://www.fx361.com/page/2021/0715/8561640.shtml",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1159,7 +1158,7 @@
    "verified": true,
    "source": "https://www.fx361.com/page/2021/0715/8561640.shtml",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1265,7 +1264,7 @@
    "verified": true,
    "source": "https://www.hanyuace.com/chinese-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1295,7 +1294,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1310,7 +1309,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1340,7 +1339,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1491,7 +1490,7 @@
    "verified": true,
    "source": "https://literatelanguages.com/blog/chinese-internet-slang.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1506,7 +1505,7 @@
    "verified": true,
    "source": "https://www.hanyuace.com/chinese-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1626,7 +1625,7 @@
    "verified": true,
    "source": "https://prepedu.com/en/blog/china-abbreviation",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1734,7 +1733,7 @@
    "verified": true,
    "source": "https://www.hanyuace.com/chinese-slang",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "chat"
   },
   {
@@ -1888,7 +1887,7 @@
    "verified": true,
    "source": "https://www.cnblogs.com/chenjian/p/15547202.html",
    "register": "safe",
-   "register_ar": "آمن مع أي حد",
+   "register_ar": "",
    "kind": "number",
    "dated": true,
    "alt": "شكل تاني: 56240 (نفس المعنى)"
