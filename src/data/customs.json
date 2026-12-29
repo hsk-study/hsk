@@ -1,0 +1,1935 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-29",
+  "titleAr": "العادات والتقاليد الصينية",
+  "titleHanzi": "中国风俗习惯",
+  "titlePinyin": "Zhōngguó fēngsú xíguàn",
+  "introAr": "خمسون موضوعًا في العادات والتقاليد الصينية، مرتّبة من التعامل اليومي إلى العمل الرسمي. لكل موضوع شرح بالعربية، والمصطلح الصيني بالبيني والمعنى، وموضعه، والخطأ الذي يقع فيه الأجنبي، ومصادره.",
+  "editorialNotesAr": [
+    "كل موضوع مسند إلى مصدر واحد أو أكثر من قائمة sources، والمصادر مُختارة من موسوعات وجامعات وجهات حكومية وأدلة ثقافية معتمدة.",
+    "ادّعاء «لا تقل 端午快乐 بل 端午安康 فقط» لم نُدرجه كقاعدة لأنه شائع على الإنترنت لا في المصادر: ظهر بعد 2015 وفنّدته صحف ومنصّات تحقّق صينية (شنغهاي 2024، شينخوا 2015).",
+    "قاعدة «ارفض الهديّة ثلاث مرات» ذُكرت كعُرف متغيّر لا كقاعدة ثابتة، لأن عدد المرات يختلف بالعلاقة وحجم الهديّة.",
+    "تقليد ترك قليل من الطعام في الطبق كمجاملة عُرض على أنه تقليد قديم تراجع مع حملات مكافحة الهدر، لا كعُرف قائم.",
+    "«哪里哪里» عُرضت كجواب تواضع تقليدي، مع التنبيه إلى أن دراسات حديثة تجد تحوّلًا نحو قبول المدح بـ 谢谢 عند شباب المدن.",
+    "لم نُدرج محظورات لا سند قوي لها (مثل الرقم 13 أو أحلام الأسنان) لأنها ليست من العادات الصينية الراسخة.",
+    "التواريخ الميلادية المذكورة للعيد القمري (6 فبراير 2027، 20 فبراير 2027، 5 أبريل 2027، 9 يونيو 2027، 15 سبتمبر 2027) مأخوذة من صفحات المصادر، وتتغيّر سنويًا."
+  ],
+  "topicCount": 50,
+  "sections": [
+    {
+      "key": "daily",
+      "titleAr": "الأدب اليومي والتعامل",
+      "order": 1,
+      "topicCount": 9
+    },
+    {
+      "key": "home",
+      "titleAr": "البيت والزيارات",
+      "order": 2,
+      "topicCount": 4
+    },
+    {
+      "key": "table",
+      "titleAr": "الطعام والمائدة",
+      "order": 3,
+      "topicCount": 8
+    },
+    {
+      "key": "gifts",
+      "titleAr": "الهدايا",
+      "order": 4,
+      "topicCount": 5
+    },
+    {
+      "key": "symbols",
+      "titleAr": "الأرقام والألوان والرموز",
+      "order": 5,
+      "topicCount": 5
+    },
+    {
+      "key": "festivals",
+      "titleAr": "المناسبات والأعياد",
+      "order": 6,
+      "topicCount": 10
+    },
+    {
+      "key": "taboos",
+      "titleAr": "المحظورات والتفاصيل الصغيرة",
+      "order": 7,
+      "topicCount": 4
+    },
+    {
+      "key": "business",
+      "titleAr": "العمل والأعمال",
+      "order": 8,
+      "topicCount": 5
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Chinese Culture: Etiquette",
+      "publisher": "Cultural Atlas (Mosaica), 2025",
+      "url": "https://theculturalatlas.org/chinese-culture/chinese-culture-etiquette"
+    },
+    {
+      "id": "S2",
+      "title": "Chinese New Year's Eve: Key Dates & Customs",
+      "publisher": "Shanghai Municipal Government",
+      "url": "https://english.shanghai.gov.cn/en-KeyDatesAndCustoms/20260121/d5fabdb61d484e0cad772a56fe343c38.html"
+    },
+    {
+      "id": "S3",
+      "title": "Chinese New Year",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_New_Year"
+    },
+    {
+      "id": "S4",
+      "title": "Lantern Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lantern_Festival"
+    },
+    {
+      "id": "S5",
+      "title": "Qingming Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Qingming_Festival"
+    },
+    {
+      "id": "S6",
+      "title": "Dragon Boat Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Boat_Festival"
+    },
+    {
+      "id": "S7",
+      "title": "Mid-Autumn Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mid-Autumn_Festival"
+    },
+    {
+      "id": "S8",
+      "title": "National Day of the People's Republic of China",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Day_of_the_People%27s_Republic_of_China"
+    },
+    {
+      "id": "S9",
+      "title": "Chinese numerology",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_numerology"
+    },
+    {
+      "id": "S10",
+      "title": "Tetraphobia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tetraphobia"
+    },
+    {
+      "id": "S11",
+      "title": "Color in Chinese culture",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Color_in_Chinese_culture"
+    },
+    {
+      "id": "S12",
+      "title": "Red envelope",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Red_envelope"
+    },
+    {
+      "id": "S13",
+      "title": "Chinese table manners",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_table_manners"
+    },
+    {
+      "id": "S14",
+      "title": "Chunyun (Spring Festival travel season)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chunyun"
+    },
+    {
+      "id": "S15",
+      "title": "Chinese honorifics",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_honorifics"
+    },
+    {
+      "id": "S16",
+      "title": "Chinese tea culture",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_tea_culture"
+    },
+    {
+      "id": "S17",
+      "title": "Why China is obsessed with numbers",
+      "publisher": "BBC Travel",
+      "url": "https://www.bbc.com/travel/article/20190210-why-china-is-obsessed-with-numbers"
+    },
+    {
+      "id": "S18",
+      "title": "Chinese gift taboos",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2015/01/27/asia/gallery/china-gift-taboos"
+    },
+    {
+      "id": "S19",
+      "title": "Chinese Table Manners: The Ultimate Guide",
+      "publisher": "CLI (StudyCLI)",
+      "url": "https://studycli.org/chinese-culture/chinese-table-manners/"
+    },
+    {
+      "id": "S20",
+      "title": "Business etiquette in China",
+      "publisher": "Trade Commissioner Service, Government of Canada",
+      "url": "https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-china-export/business-etiquette-china.html"
+    },
+    {
+      "id": "S21",
+      "title": "How To Address People In Chinese: What Everyone Actually Says",
+      "publisher": "Stellar Chinese",
+      "url": "https://www.stellarchinese.com/address-people-in-chinese/"
+    },
+    {
+      "id": "S22",
+      "title": "Chinese Refusals",
+      "publisher": "CARLA, University of Minnesota",
+      "url": "https://archive.carla.umn.edu/speechacts/refusals/chinese.html"
+    },
+    {
+      "id": "S23",
+      "title": "Reconstructing the concept of face in cultural sociology",
+      "publisher": "The Journal of Chinese Sociology (Springer), 2017",
+      "url": "https://link.springer.com/article/10.1186/s40711-017-0069-y"
+    },
+    {
+      "id": "S24",
+      "title": "A conceptual refinement of ritual: The case of guanxi",
+      "publisher": "PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11717165/"
+    },
+    {
+      "id": "S25",
+      "title": "What is tiaoxiu? China's makeup workdays explained",
+      "publisher": "China Plainly",
+      "url": "https://chinaplainly.com/holidays/what-is-tiaoxiu/"
+    },
+    {
+      "id": "S26",
+      "title": "As China's Golden Week begins, its 'tiaoxiu' policy dulls holiday glow for some",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-golden-week-tiaoxiu-holiday-consumption-economy-4649281"
+    },
+    {
+      "id": "S27",
+      "title": "Chinese Etiquette for Visiting a Chinese Home",
+      "publisher": "ThoughtCo",
+      "url": "https://www.thoughtco.com/chinese-etiquette-visiting-a-home-687432"
+    },
+    {
+      "id": "S28",
+      "title": "Why Do People Tap Their Fingers on the Table When Tea Is Poured?",
+      "publisher": "CHA-EN (茶苑)",
+      "url": "https://chaentea.com/en/blogs/tea-culture/koushirei-finger-tapping-tea-etiquette"
+    },
+    {
+      "id": "S29",
+      "title": "The art of giving to Chinese",
+      "publisher": "China Culture (chinaculture.org)",
+      "url": "https://en.chinaculture.org/2015-02/24/content_601966.htm"
+    },
+    {
+      "id": "S30",
+      "title": "Ben Ming Nian, Chinese Zodiac Year of Birth",
+      "publisher": "TravelChinaGuide",
+      "url": "https://www.travelchinaguide.com/intro/social_customs/zodiac/ben-ming-nian.htm"
+    },
+    {
+      "id": "S31",
+      "title": "Taboos teach children manners: folklorist",
+      "publisher": "Taipei Times, 5 April 2019",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2019/04/05/2003712845"
+    },
+    {
+      "id": "S32",
+      "title": "What Americans Misunderstand About Chinese Politeness",
+      "publisher": "Polyglottist Language Academy",
+      "url": "https://www.polyglottistlanguageacademy.com/language-culture-travelling-blog/2025/8/7/what-americans-misunderstand-about-chinese-politeness"
+    },
+    {
+      "id": "S33",
+      "title": "Chinese Business Dinner Etiquette: The Essentials",
+      "publisher": "Harris Sliwoski",
+      "url": "https://harris-sliwoski.com/chinalawblog/chinese-business-dinner-etiquette-the-essentials/"
+    },
+    {
+      "id": "S34",
+      "title": "Why Chinese Speakers Refuse a Gift Before Taking It",
+      "publisher": "HanziBloc",
+      "url": "https://hanzibloc.com/blog/refusing-gifts-keqi/"
+    },
+    {
+      "id": "S35",
+      "title": "Why do people wear red underwear in the New Year?",
+      "publisher": "China Daily",
+      "url": "https://language.chinadaily.com.cn/a/202401/02/WS6593d660a3105f21a507a2d0.html"
+    },
+    {
+      "id": "S36",
+      "title": "21 Chinese New Year's Customs and Traditions You Should Know",
+      "publisher": "TravelChinaGuide",
+      "url": "https://www.travelchinaguide.com/essential/holidays/new-year/customs.htm"
+    },
+    {
+      "id": "S37",
+      "title": "Qingming Festival in China, Tomb-Sweeping Day",
+      "publisher": "TravelChinaGuide",
+      "url": "https://www.travelchinaguide.com/essential/holidays/qingming.htm"
+    },
+    {
+      "id": "S38",
+      "title": "Public holidays in China",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Public_holidays_in_China"
+    },
+    {
+      "id": "S39",
+      "title": "Qixi Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Qixi_Festival"
+    },
+    {
+      "id": "S40",
+      "title": "Double Ninth Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Double_Ninth_Festival"
+    },
+    {
+      "id": "S41",
+      "title": "Dongzhi Festival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dongzhi_Festival"
+    },
+    {
+      "id": "S42",
+      "title": "Chinese Islamic cuisine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Islamic_cuisine"
+    },
+    {
+      "id": "S43",
+      "title": "网传端午节不能互祝快乐只可祝安康 专家质疑",
+      "publisher": "Xinhua / Chongqing Morning Post, 22 June 2015",
+      "url": "http://www.xinhuanet.com/politics/2015-06/22/c_127937097.htm"
+    },
+    {
+      "id": "S44",
+      "title": "只说端午安康不说端午快乐？辟谣不如谣言传得快和广",
+      "publisher": "Shanghai rumour-debunking platform / The Paper, 10 June 2024",
+      "url": "https://www.thepaper.cn/newsDetail_forward_27686618"
+    }
+  ],
+  "topics": [
+    {
+      "id": "cust-001",
+      "order": 1,
+      "section": "daily",
+      "titleAr": "التحية عند اللقاء",
+      "summaryAr": "التحية الأساسية هي 你好 (nǐ hǎo)، وتُقال لمن تعرفه ولمن لا تعرفه على حد سواء. وفي المواقف الرسمية ومع كبار السنّ والمدرّسين تُستعمل 您好 (nín hǎo) التي تحمل قدرًا أكبر من الاحترام. المصافحة باليد شائعة في اللقاءات الرسمية وفي العمل، أما العناق والقُبَل على الوجنتين فليست من عادات اللقاء في العلاقات العادية.",
+      "terms": [
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "arabic": "تحية عادية: مرحبًا"
+        },
+        {
+          "hanzi": "您好",
+          "pinyin": "nín hǎo",
+          "arabic": "تحية توقير: مرحبًا حضرتك"
+        },
+        {
+          "hanzi": "你吃了吗",
+          "pinyin": "nǐ chī le ma",
+          "arabic": "هل أكلت؟ (تحية تقليدية لا دعوة)"
+        }
+      ],
+      "phrase": {
+        "hanzi": "你好，很高兴认识你。",
+        "pinyin": "nǐ hǎo, hěn gāoxìng rènshi nǐ",
+        "arabic": "مرحبًا، سعيد بمعرفتك."
+      },
+      "whenAr": "في كل لقاء: دخول محل، مقابلة زميل، بداية درس. ومع كبار السن والمدرّسين استخدم 您好.",
+      "mistakeAr": "أن يظنّ المتعلّم أن 你吃了吗 دعوة إلى الطعام؛ هي تحية تعني الاهتمام بالحال، والجواب عنها بسيط: 吃了 (أكلت) أو 还没 (ليس بعد). والخطأ الثاني عناق من تقابله أول مرة أو تقبيله، وهو ما يُحرج الطرف الآخر.",
+      "variantAr": "الشباب في المدن الكبرى يستخدمون 嗨 أو hello بينهم، و你吃了吗 تتراجع عند جيل الشباب وتكثر عند الأكبر سنًّا وفي المدن الصغيرة.",
+      "sourceIds": [
+        "S21",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-002",
+      "order": 2,
+      "section": "daily",
+      "titleAr": "الفرق بين 你 و您",
+      "summaryAr": "الضمير 你 (nǐ) هو الأصل في مخاطبة المفرد، و您 (nín) صيغة توقير تُستعمل مع من هو أكبر مقامًا أو سنًّا: الأستاذ، المدير، الزبون، والغريب في موقف خدمي. الفرق في الصيغة لا في المعنى، لكن استعمال 您 مع صديق قريب قد يُفهم كتذكير بالمسافة بينكما أو كسخرية خفيفة. والاستعمال في تراجع: كثير من شباب المدن يخاطبون حتى المدرّسين بـ 你 في المواقف غير الرسمية.",
+      "terms": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "arabic": "أنت (عادي)"
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "arabic": "أنت (توقير)"
+        }
+      ],
+      "whenAr": "في المراسلات الرسمية، ومع كبار السن، ومع الزبائن، وفي أول لقاء. وبعد أن تصير العلاقة ودّية يتحوّل الطرفان عادة إلى 你.",
+      "mistakeAr": "إمّا الإفراط في 您 حتى مع الأصدقاء فيبدو الكلام متكلّفًا، أو إسقاطه مع أستاذ أو مدير فيبدو الكلام قليل الاحترام.",
+      "variantAr": "الاستعمال يختلف بالمنطقة والجيل؛ في بكين يُسمع 您 كثيرًا في الكلام اليومي، وفي الجنوب أقل.",
+      "sourceIds": [
+        "S15",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-003",
+      "order": 3,
+      "section": "daily",
+      "titleAr": "كيف تنادي الناس",
+      "summaryAr": "في الصينية يُنادى الناس بأدوارهم أو ألقابهم أكثر من أسمائهم: 老师 (lǎoshī) للمدرّس، و师傅 (shīfu) للسائق والفنّي والحرفي، و阿姨 (āyí) للمرأة في سنّ الوالدة، و叔叔 (shūshu) للرجل في سنّ الوالد، و老板 (lǎobǎn) لصاحب المتجر أو المدير. واللقب يأتي بعد اسم العائلة لا قبله: 王老师 صحيح، و老师王 خطأ. ومع الغرباء يُستعمل أيضًا 大哥 (dàgē) و小姐姐 (xiǎojiějie) في المخاطبة الودّية.",
+      "terms": [
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "arabic": "أستاذ"
+        },
+        {
+          "hanzi": "师傅",
+          "pinyin": "shīfu",
+          "arabic": "معلّم/فنّي (سائق، سبّاك، طبّاخ)"
+        },
+        {
+          "hanzi": "阿姨",
+          "pinyin": "āyí",
+          "arabic": "خالة (امرأة في سنّ الوالدة)"
+        },
+        {
+          "hanzi": "叔叔",
+          "pinyin": "shūshu",
+          "arabic": "عمّ (رجل في سنّ الوالد)"
+        },
+        {
+          "hanzi": "老板",
+          "pinyin": "lǎobǎn",
+          "arabic": "مدير/صاحب المحل"
+        },
+        {
+          "hanzi": "王老师",
+          "pinyin": "Wáng lǎoshī",
+          "arabic": "الأستاذ وانغ"
+        }
+      ],
+      "whenAr": "في كل تعامل يومي: مطعم، سيارة أجرة، صيدلية، جامعة، وجيران.",
+      "mistakeAr": "مناداة المدرّس باسمه الأول، أو استعمال 小姐 (xiǎojiě) لشابة في البرّ الصيني لأنها قد تُفهم إشارة إلى مهنة أخرى؛ والأفضل 小姐姐 أو 美女 في المخاطبة الودّية، و服务员 (fúwùyuán) لموظف الخدمة.",
+      "variantAr": "美女 و帅哥 شائعتان في المحلات والمطاعم وبعض الناس يجدها أقل تهذيبًا، وفي المؤسسات الرسمية يُستعمل اللقب الوظيفي وحده.",
+      "sourceIds": [
+        "S21",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-004",
+      "order": 4,
+      "section": "daily",
+      "titleAr": "面子: الوجه والاعتبار",
+      "summaryAr": "面子 (miànzi) هو الاعتبار الاجتماعي: الصورة التي يراها الناس فيك، وما تكسبه أو تخسره أمامهم. والمجاملة الصينية تعمل على منح الطرف الآخر وجهًا (给面子) وحفظه (留面子)، لذلك يُنصح بتوجيه النقد على انفراد لا أمام الجماعة. ويُفرّق الباحثون بين 面子 بمعنى المكانة والوجاهة، و脸 (liǎn) بمعنى الكرامة الأخلاقية، وإن كان الاستعمال اليومي يخلط بينهما.",
+      "terms": [
+        {
+          "hanzi": "面子",
+          "pinyin": "miànzi",
+          "arabic": "الوجه: الاعتبار أمام الناس"
+        },
+        {
+          "hanzi": "给面子",
+          "pinyin": "gěi miànzi",
+          "arabic": "أن تمنحه اعتبارًا"
+        },
+        {
+          "hanzi": "丢面子",
+          "pinyin": "diū miànzi",
+          "arabic": "أن يفقد اعتباره"
+        },
+        {
+          "hanzi": "留面子",
+          "pinyin": "liú miànzi",
+          "arabic": "أن تحفظ له وجهه"
+        }
+      ],
+      "whenAr": "عند النقد، والرفض، والتفاوض، والمدح أمام الآخرين، وفي أي موقف فيه جمهور.",
+      "mistakeAr": "تصحيح خطأ زميل أو أستاذ أمام الآخرين، أو رفض طلب رفضًا صريحًا في مجلس؛ يُقرأ هذا هجومًا على الشخص لا حرصًا على الدقة.",
+      "variantAr": "الحدّة في حفظ الوجه تختلف بالشخص والمكان: في العمل الرسمي والمجالس الكبيرة أشدّ، وبين الأصدقاء أخفّ.",
+      "sourceIds": [
+        "S23",
+        "S22",
+        "S20"
+      ]
+    },
+    {
+      "id": "cust-005",
+      "order": 5,
+      "section": "daily",
+      "titleAr": "客气: التكلّف والمسافة المهذّبة",
+      "summaryAr": "客气 (kèqi) ليس مجرد الأدب، بل هو العُرف الذي ينظّم المسافة بين الناس ويمنع الإثقال على الآخر. 别客气 (bié kèqi) تعني لا تتكلّف معي، و不客气 (bú kèqi) هي الجواب المعتاد على الشكر، و太客气了 (tài kèqi le) تُقال لمن أفرط في المجاملة أو جاء بهديّة. ومن معانيها أن يرفض المضيف أول عرض منك بلطف ثم يعود فيعرض مرة أخرى، لذلك يبدو الكلام الصيني أحيانًا دائريًا: العرض يُقدَّم مرتين والقبول يأتي بعد تردّد.",
+      "terms": [
+        {
+          "hanzi": "客气",
+          "pinyin": "kèqi",
+          "arabic": "تكلّف مهذّب، مراعاة المسافة"
+        },
+        {
+          "hanzi": "别客气",
+          "pinyin": "bié kèqi",
+          "arabic": "لا تتكلّف"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "arabic": "لا شكر على واجب"
+        },
+        {
+          "hanzi": "太客气了",
+          "pinyin": "tài kèqi le",
+          "arabic": "هذا كثير منك"
+        }
+      ],
+      "whenAr": "في البيوت، وفي المطاعم، وفي تبادل الهدايا والخدمات، وفي المراسلات مع من تعرفه معرفة سطحية.",
+      "mistakeAr": "فهم 客气 على أنها برود أو رفض حقيقي، أو الردّ على كل عرض بـ لا شكرًا من أول مرة؛ والأصح أن ترفض مرة بلطف ثم تقبل عند الإلحاح الثاني.",
+      "variantAr": "بين الأصدقاء المقرّبين يقلّ 客气، وزيادته قد تعني أن العلاقة تراجعت.",
+      "sourceIds": [
+        "S32",
+        "S34",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-006",
+      "order": 6,
+      "section": "daily",
+      "titleAr": "الرفض غير المباشر",
+      "summaryAr": "الرفض في الصينية يبدأ عادة بعبارة تترك بابًا مواربًا: 再说吧 (zài shuō ba) لاحقًا، 我考虑一下 (wǒ kǎolǜ yíxià) سأفكّر، 可能不太方便 (kěnéng bú tài fāngbiàn) قد لا يكون مناسبًا، 下次吧 (xià cì ba) في المرة القادمة. وهذه العبارات رفض في معظم المواقف، لا وعد بالعودة إلى الموضوع. ويوصي الباحثون في تعليم الصينية بأن يفهم المتعلّم الرفض من سياقه: من يرفض طلبك في مجلس عام قد يقبله إذا سألته على انفراد.",
+      "terms": [
+        {
+          "hanzi": "再说吧",
+          "pinyin": "zài shuō ba",
+          "arabic": "لاحقًا (رفض مهذّب)"
+        },
+        {
+          "hanzi": "我考虑一下",
+          "pinyin": "wǒ kǎolǜ yíxià",
+          "arabic": "سأفكّر"
+        },
+        {
+          "hanzi": "不太方便",
+          "pinyin": "bú tài fāngbiàn",
+          "arabic": "غير مناسب"
+        },
+        {
+          "hanzi": "下次吧",
+          "pinyin": "xià cì ba",
+          "arabic": "في المرة القادمة"
+        }
+      ],
+      "whenAr": "مع الأساتذة والمديرين وكبار السن، وفي الدعوات والطلبات، وفي العمل.",
+      "mistakeAr": "الضغط على الطرف الآخر بعد 我考虑一下 كأنها موافقة مبدئية، أو استخدام 不 وحدها مع أستاذ؛ بين الأصدقاء الشباب يصير الرفض المباشر طبيعيًا.",
+      "variantAr": "الحدّة تختلف بالعلاقة والجيل: الأصدقاء الشباب أصرح، والمواقف الرسمية أكثر لفًّا.",
+      "sourceIds": [
+        "S22",
+        "S32"
+      ]
+    },
+    {
+      "id": "cust-007",
+      "order": 7,
+      "section": "daily",
+      "titleAr": "关系 و人情: شبكة العلاقات",
+      "summaryAr": "关系 (guānxi) شبكة العلاقات التي يقوم عليها كثير من التعامل في الصين، ومعها 人情 (rénqíng) أي رصيد المعروف بين الناس: خدمة تُقدَّم اليوم تُردّ لاحقًا. وبناء العلاقة يسبق العمل في الغالب: يُعرَّف الناس ببعضهم، ويجلسون على الطعام، ثم يأتي الاتفاق. وليست 关系 فسادًا بالضرورة، لكنها قد تنزلق إليه حين تُستعمل النفوذ مقابل منفعة.",
+      "terms": [
+        {
+          "hanzi": "关系",
+          "pinyin": "guānxi",
+          "arabic": "شبكة العلاقات"
+        },
+        {
+          "hanzi": "人情",
+          "pinyin": "rénqíng",
+          "arabic": "رصيد المعروف"
+        },
+        {
+          "hanzi": "帮忙",
+          "pinyin": "bāngmáng",
+          "arabic": "يُساعد"
+        }
+      ],
+      "whenAr": "في العمل والتجارة، وفي طلب مساعدة من زميل أو جار، وفي التقديم إلى وظيفة عبر معرفة.",
+      "mistakeAr": "التعامل مع العلاقة كصفقة فورية: أن تطلب خدمة من شخص لم تبنِ معه شيئًا، أو أن تعرض مالًا مقابل معروف فيُقرأ ذلك إهانة؛ والطريقة المقبولة هديّة صغيرة أو خدمة متبادلة لا نقد.",
+      "variantAr": "الجامعات والدوائر في الصين تعمل أيضًا بالنظام الرسمي والامتحانات، فليس كل شيء يمرّ بالمعرفة.",
+      "sourceIds": [
+        "S24",
+        "S20"
+      ]
+    },
+    {
+      "id": "cust-008",
+      "order": 8,
+      "section": "daily",
+      "titleAr": "الدقة في المواعيد",
+      "summaryAr": "الصينيون دقيقون في المواعيد الرسمية: أول لقاء، اجتماع عمل، موعد في مستشفى أو دائرة حكومية. أما المواعيد غير الرسمية بين الأصدقاء والعائلة فالتسامح فيها أكبر، وقد يتأخر الناس ربع ساعة من غير أن يُعدّ ذلك إساءة. والقاعدة العملية أن تصل في الوقت أو قبله بقليل في كل ما له صفة رسمية، وأن تسأل صديقك عن العُرف قبل مناسبة عائلية.",
+      "terms": [
+        {
+          "hanzi": "准时",
+          "pinyin": "zhǔnshí",
+          "arabic": "في الموعد"
+        },
+        {
+          "hanzi": "迟到",
+          "pinyin": "chídào",
+          "arabic": "يتأخّر"
+        }
+      ],
+      "whenAr": "الاجتماعات، المقابلات، الدروس، والمواعيد الرسمية.",
+      "mistakeAr": "التأخر على أستاذ أو مدير اعتمادًا على أن التأخير عادي في الصين، أو الاعتذار الطويل على تأخّر لا يحتاج اعتذارًا.",
+      "sourceIds": [
+        "S1",
+        "S20"
+      ]
+    },
+    {
+      "id": "cust-009",
+      "order": 9,
+      "section": "daily",
+      "titleAr": "المدح والتواضع",
+      "summaryAr": "الجواب التقليدي على المدح هو التقليل منه أو ردّه، ولذلك تظهر 哪里哪里 (nǎli nǎli) في كثير من كتب تعليم الصينية كأنها القاعدة. لكن دراسات حديثة على جواب المدح في المدن الصينية تُظهر تحوّلًا واضحًا نحو قبول المدح، خاصة عند الشباب: 谢谢 بعد مدح ثيابك أو لغتك لم يعد مفاجئًا. والملاحظة نفسها تنطبق على 谢谢 عمومًا: كثرة قولها داخل العائلة قد تُشعر بالمسافة، ويُعبَّر عن التقدير بالفعل والالتفات أكثر من الكلمة.",
+      "terms": [
+        {
+          "hanzi": "哪里哪里",
+          "pinyin": "nǎli nǎli",
+          "arabic": "لا، هذا كثير (تواضع تقليدي)"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "arabic": "شكرًا"
+        },
+        {
+          "hanzi": "过奖了",
+          "pinyin": "guò jiǎng le",
+          "arabic": "أثنيتَ أكثر من حقّي"
+        }
+      ],
+      "whenAr": "عند المدح، وعند الشكر، وفي تقديم الطعام أو الهديّة.",
+      "mistakeAr": "الاعتماد على 哪里哪里 في كل مرة فتبدو عبارة كتابية قديمة، أو الامتناع عن 谢谢 ظنًّا أنها تُبعد الناس؛ والأصح أن تقرأ الشخص والموقف.",
+      "variantAr": "التواضع لم يختفِ لكن صورته تغيّرت: الشباب في المدن يقبلون المدح أكثر من الأجيال الأكبر.",
+      "sourceIds": [
+        "S32",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-010",
+      "order": 10,
+      "section": "home",
+      "titleAr": "خلع الحذاء عند الباب",
+      "summaryAr": "في معظم البيوت الصينية يُخلع الحذاء عند الباب، وقد تجد رفّ أحذية أو خفّين (拖鞋 tuōxié) معدّة للضيوف. وإن كان المضيف ينتعل حافيًا أو بجوارب فاخلع حذاءك من غير سؤال. بعض البيوت توفّر خفًّا للضيف وبعضها يتركك بجواربك، وفي الشتاء قد يُعرض عليك زوج دافئ.",
+      "terms": [
+        {
+          "hanzi": "拖鞋",
+          "pinyin": "tuōxié",
+          "arabic": "خفّ البيت"
+        },
+        {
+          "hanzi": "换鞋",
+          "pinyin": "huàn xié",
+          "arabic": "تبديل الحذاء"
+        }
+      ],
+      "whenAr": "عند دخول بيت أو شقة، وفي بعض المكاتب الصغيرة ودور العبادة.",
+      "mistakeAr": "الدخول بالحذاء لأن الباب مفتوح أو لأن الأرض تبدو نظيفة، أو رفض الخفّ المعروض.",
+      "sourceIds": [
+        "S27",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-011",
+      "order": 11,
+      "section": "home",
+      "titleAr": "لا تذهب خالي اليدين",
+      "summaryAr": "الزيارة في الصين تُصحب بشيء صغير: فاكهة، حليب، شاي، حلوى، أو طعام من بلدك. تُقدَّم بيدين وتُوصف بأنها 一点心意 (yìdiǎn xīnyì) أي تعبير بسيط عن التقدير. والمضيف يقابلها بالشاي والفاكهة والمكسّرات، وإن رفضت عرضه سيعود فيعرض مرة أو مرتين، والقبول بعد تردّد واحد هو الأدب. والهديّة هنا لا تُقاس بثمنها بل بحسن الاختيار.",
+      "terms": [
+        {
+          "hanzi": "一点心意",
+          "pinyin": "yìdiǎn xīnyì",
+          "arabic": "تعبير بسيط عن التقدير"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "arabic": "فاكهة"
+        },
+        {
+          "hanzi": "特产",
+          "pinyin": "tèchǎn",
+          "arabic": "منتج محلي مميّز"
+        }
+      ],
+      "whenAr": "زيارة بيت، عيادة مريض، أول لقاء بأهل صديق، وزيارات رأس السنة.",
+      "mistakeAr": "الحضور بلا شيء لأن الدعوة كانت ودّية، أو الإفراط في هديّة غالية تُحرج المضيف وتُلزمه بالردّ.",
+      "variantAr": "في المدن صار الاتصال قبل الزيارة هو العُرف، وفي الأحياء والأرياف ما زال الناس يزورون بلا موعد.",
+      "sourceIds": [
+        "S1",
+        "S27"
+      ]
+    },
+    {
+      "id": "cust-012",
+      "order": 12,
+      "section": "home",
+      "titleAr": "أين تجلس",
+      "summaryAr": "الجلوس يتبع الترتيب: الأكبر سنًّا أو الأعلى مقامًا يجلس في المكان المواجه للباب أو في صدر المجلس (上座 shàngzuò)، والضيف يُدلّ إلى مكانه لا يختاره. انتظر حتى يُشار إليك بالجلوس، ولا تجلس على طرف الأريكة الذي يجلس عليه كبير القوم. وفي البيوت الصغيرة قد يكون المكان ضيّقًا فلا تعتذر عن ذلك ولا تتحرّك كثيرًا.",
+      "terms": [
+        {
+          "hanzi": "上座",
+          "pinyin": "shàngzuò",
+          "arabic": "مقعد الصدارة"
+        },
+        {
+          "hanzi": "请坐",
+          "pinyin": "qǐng zuò",
+          "arabic": "تفضّل بالجلوس"
+        }
+      ],
+      "whenAr": "زيارات البيوت، ومجالس العائلة، ومآدب العمل.",
+      "mistakeAr": "اختيار أفضل مكان لنفسك، أو الجلوس قبل كبار السن، أو السير في البيت وفتح الأبواب بلا دعوة.",
+      "sourceIds": [
+        "S19",
+        "S13",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-013",
+      "order": 13,
+      "section": "home",
+      "titleAr": "توقيت الزيارة والمكوث",
+      "summaryAr": "الزيارة العائلية في الصين قد تكون طويلة: تُقدَّم الشاي والفاكهة، ويُسأل عن الأهل والعمل، ويُصرّ على البقاء للطعام. لا تتعجّل بالانصراف، لكن لا تُطل حتى يملّ المضيف؛ والانصراف يكون بعد الشاي الثاني أو بعد الطعام. وفي رأس السنة تتتابع الزيارات في اليوم نفسه، ويمرّ الناس على الأقارب والجيران بزيارات قصيرة.",
+      "terms": [
+        {
+          "hanzi": "拜年",
+          "pinyin": "bàinián",
+          "arabic": "زيارات التهنئة في رأس السنة"
+        },
+        {
+          "hanzi": "串门",
+          "pinyin": "chuànmén",
+          "arabic": "زيارة الجيران والأقارب"
+        }
+      ],
+      "whenAr": "زيارات الأصدقاء والعائلة، وزيارات رأس السنة.",
+      "mistakeAr": "فهم عبارة «تعال في أي وقت» كموعد محدد، أو الانصراف فورًا بعد الشاي ظنًّا أنك تخفّف العبء.",
+      "sourceIds": [
+        "S1",
+        "S27"
+      ]
+    },
+    {
+      "id": "cust-014",
+      "order": 14,
+      "section": "table",
+      "titleAr": "الجلوس على المائدة",
+      "summaryAr": "المائدة الصينية مستديرة في الغالب، والجلوس فيها ترتيب: 上座 (shàngzuò) هو المكان المواجه للباب ويُعطى للضيف الأهم أو للأكبر، والمضيف يجلس مقابله. ولا تبدأ الأكل قبل أن يبدأ الأكبر سنًّا، ولا تُدِر الطاولة الدوّارة (转盘 zhuànpán) إلا بعد أن يأخذ من أمامه طعامه. وفي المآدب الرسمية تُوضع بطاقات أو يُدلّ كل واحد إلى مقعده.",
+      "terms": [
+        {
+          "hanzi": "上座",
+          "pinyin": "shàngzuò",
+          "arabic": "مقعد الصدارة"
+        },
+        {
+          "hanzi": "转盘",
+          "pinyin": "zhuànpán",
+          "arabic": "الطاولة الدوّارة"
+        },
+        {
+          "hanzi": "主位",
+          "pinyin": "zhǔwèi",
+          "arabic": "مقعد المضيف"
+        }
+      ],
+      "whenAr": "كل وجبة جماعية: عائلية، مع الأصدقاء، أو عمل.",
+      "mistakeAr": "أخذ مقعد الصدارة، أو الأكل قبل الكبار، أو إدارة الطاولة الدوّارة بسرعة فوق أكواب الآخرين.",
+      "sourceIds": [
+        "S19",
+        "S13",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-015",
+      "order": 15,
+      "section": "table",
+      "titleAr": "آداب عصي الطعام",
+      "summaryAr": "للعصي قواعد صارمة: لا تُغرس واقفة في طبق الأرز لأن صورتها صورة البخور في الجنائز، ولا تُقرع بها حافة الطبق لأنها صورة التسوّل، ولا يُشار بها إلى أحد، ولا تُستخدم لالتقاط الطعام كالرمح. وتوضع على مسندها أو عرضًا على حافة الطبق بعد الأكل. وحين تُقدَّم 公筷 (gōngkuài) أي عصي التقديم المشتركة، استعملها في الأطباق المشتركة لا عصيك.",
+      "terms": [
+        {
+          "hanzi": "筷子",
+          "pinyin": "kuàizi",
+          "arabic": "العصي"
+        },
+        {
+          "hanzi": "公筷",
+          "pinyin": "gōngkuài",
+          "arabic": "عصي التقديم المشتركة"
+        },
+        {
+          "hanzi": "碗",
+          "pinyin": "wǎn",
+          "arabic": "الطبق/السلطانية"
+        }
+      ],
+      "whenAr": "كل وجبة تُؤكل بالعصي، وفي المطاعم حيث تُقدَّم أطباق مشتركة.",
+      "mistakeAr": "غرس العصي في الأرز أمام مضيف صيني، أو تحريك الطعام في الطبق المشترك بحثًا عن القطعة الأفضل، أو النقر بالعصي على الطبق.",
+      "sourceIds": [
+        "S13",
+        "S19",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-016",
+      "order": 16,
+      "section": "table",
+      "titleAr": "النخب والكحول",
+      "summaryAr": "في المآدب يُتداول النخب: 干杯 (gānbēi) تعني أفرغ الكأس، و随意 (suíyì) تعني على راحتك. وحين تُقرع الكؤوس يخفض الأصغر أو الأدنى مقامًا كأسه قليلًا عن كأس الأكبر، ولا يُشرب قبل النخب ولا وحده. والمشروب الرسمي غالبًا 白酒 (báijiǔ) قويّ التركيز ويُقدَّم في كؤوس صغيرة. ورفض النخب كلها قد يُفهم إهانة، والتخفيف ممكن بنخب بالشاي مع اعتذار لطيف.",
+      "terms": [
+        {
+          "hanzi": "干杯",
+          "pinyin": "gānbēi",
+          "arabic": "أفرغ الكأس"
+        },
+        {
+          "hanzi": "敬酒",
+          "pinyin": "jìngjiǔ",
+          "arabic": "يخاطبك بنخب احترامًا"
+        },
+        {
+          "hanzi": "随意",
+          "pinyin": "suíyì",
+          "arabic": "على راحتك"
+        },
+        {
+          "hanzi": "白酒",
+          "pinyin": "báijiǔ",
+          "arabic": "خمر صيني مقطّر قوي"
+        }
+      ],
+      "phrase": {
+        "hanzi": "我敬您一杯。",
+        "pinyin": "wǒ jìng nín yī bēi",
+        "arabic": "أشرب نخبك."
+      },
+      "whenAr": "مآدب العمل، الأعراس، لمّات العائلة، وزيارات رأس السنة.",
+      "mistakeAr": "رفع كأسك أعلى من كأس الأكبر سنًّا، أو الشرب قبل النخب، أو رفض كل نخب بلا تفسير.",
+      "variantAr": "جيل الشباب يشرب أقل من الأجيال السابقة، والامتناع الكامل صار مقبولًا في كثير من دوائر العمل إذا صُرّح به في البداية.",
+      "sourceIds": [
+        "S20",
+        "S33",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-017",
+      "order": 17,
+      "section": "table",
+      "titleAr": "من يدفع",
+      "summaryAr": "من يدعو يدفع: 请客 (qǐngkè) تعني أن الدعوة على حساب الداعي، و买单 (mǎidān) هي دفع الفاتورة. وفي المطعم يتسابق الضيوف على الدفع بعبارات مثل 我来我来 (wǒ lái wǒ lái) أنا أدفع، وهو تنافس شكلي في معظمه لأن الداعي هو من يدفع فعلًا. وبين الأصدقاء الشباب صار ＡＡ制 أي تقسيم الفاتورة أمرًا عاديًا، خاصة في المدن الكبرى.",
+      "terms": [
+        {
+          "hanzi": "请客",
+          "pinyin": "qǐngkè",
+          "arabic": "يدعو على حسابه"
+        },
+        {
+          "hanzi": "买单",
+          "pinyin": "mǎidān",
+          "arabic": "دفع الفاتورة"
+        },
+        {
+          "hanzi": "ＡＡ制",
+          "pinyin": "AA zhì",
+          "arabic": "تقسيم الفاتورة"
+        }
+      ],
+      "whenAr": "المطاعم، المقاهي، رحلات المجموعة، ومناسبات العمل.",
+      "mistakeAr": "الإصرار على الدفع حتى تُحرج المضيف، أو عدم إظهار الرغبة في الدفع أصلًا؛ والموقف الصحيح أن تعرض مرة أو مرتين ثم تقبل.",
+      "sourceIds": [
+        "S19",
+        "S33",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-018",
+      "order": 18,
+      "section": "table",
+      "titleAr": "الأطباق المشتركة والبواقي",
+      "summaryAr": "الطعام يُوضع في وسط المائدة في أطباق مشتركة، ولكل واحد طبقه وطبق أرزه. وتقليد قديم يقول إن ترك قليل من الطعام في الطبق دليل على كرم المضيف، وإن إفراغه قد يعني أنه لم يُشبعك. لكن هذا التقليد تراجع في السنوات الأخيرة مع حملات مكافحة الهدر مثل 光盘行动 (guāngpán xíngdòng) التي تدعو إلى عدم ترك بقايا، وصار أخذ الباقي إلى البيت (打包 dǎbāo) أمرًا عاديًا.",
+      "terms": [
+        {
+          "hanzi": "光盘行动",
+          "pinyin": "guāngpán xíngdòng",
+          "arabic": "حملة لا تترك طعامًا في الطبق"
+        },
+        {
+          "hanzi": "打包",
+          "pinyin": "dǎbāo",
+          "arabic": "تأخذ الباقي معك"
+        },
+        {
+          "hanzi": "主食",
+          "pinyin": "zhǔshí",
+          "arabic": "الأرز/المعكرونة (الطعام الأساسي)"
+        }
+      ],
+      "whenAr": "الوجبات الجماعية في المطاعم والبيوت.",
+      "mistakeAr": "إفراغ كل طبق في مأدبة رسمية ظنًّا أن ذلك مجاملة، أو ترك نصف الطعام في زمن صارت فيه مكافحة الهدر سياسة عامة.",
+      "variantAr": "العُرف يختلف بين الأجيال: الكبار ما زالوا يرون في ترك القليل كرمًا، والشباب يرون فيه هدرًا.",
+      "sourceIds": [
+        "S1",
+        "S19"
+      ]
+    },
+    {
+      "id": "cust-019",
+      "order": 19,
+      "section": "table",
+      "titleAr": "الشاي وآداب صبّه",
+      "summaryAr": "الشاي حاضر في كل مجلس: يُقدَّم للضيف فور جلوسه ويُعاد ملؤه من غير أن يُطلب. والأصغر يصبّ للأكبر، ويصبّ للآخرين قبل نفسه، ويقدّم الكأس بيدين. ولمن يشكره على الصبّ حركة معروفة هي 叩指礼 (kòuzhǐlǐ): نقر الطاولة بإصبعين مثنيين مرتين أو ثلاثًا أمام الكأس، وهي شكر صامت يُستعمل حين يكون الكلام مقطوعًا أو الفم ممتلئًا.",
+      "terms": [
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "arabic": "شاي"
+        },
+        {
+          "hanzi": "倒茶",
+          "pinyin": "dào chá",
+          "arabic": "صبّ الشاي"
+        },
+        {
+          "hanzi": "叩指礼",
+          "pinyin": "kòuzhǐlǐ",
+          "arabic": "نقر الأصابع شكرًا على الصبّ"
+        }
+      ],
+      "whenAr": "في البيوت والمطاعم ودور الشاي، وفي أي مجلس فيه إبريق.",
+      "mistakeAr": "صبّ الشاي لنفسك قبل الآخرين، أو تجاهل من صبّ لك، أو الامتناع عن الشاي المعروض رفضًا لكل عرض.",
+      "variantAr": "نقر الأصابع أشيع في جنوب الصين وهونغ كونغ، وفي الشمال يكفي أن تقول 谢谢 أو أن ترفع كأسك قليلًا.",
+      "sourceIds": [
+        "S28",
+        "S13",
+        "S16",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-020",
+      "order": 20,
+      "section": "table",
+      "titleAr": "ترتيب الوجبة",
+      "summaryAr": "الوجبة الصينية تبدأ بأطباق باردة ثم ساخنة، ويأتي الأرز أو المعكرونة أو الزلابية (主食 zhǔshí) في النهاية، وقد يأتي الحساء بعدها لا قبلها. وفي المآدب تُقدَّم السمكة كاملة برأسها وذيلها رمزًا للاكتمال، ويُختَم الطعام بفاكهة مقطّعة. لذلك لا تنتظر الأرز في البداية، ولا تشبع من المقبلات قبل الأطباق الرئيسية.",
+      "terms": [
+        {
+          "hanzi": "主食",
+          "pinyin": "zhǔshí",
+          "arabic": "الطعام الأساسي (أرز/معكرونة)"
+        },
+        {
+          "hanzi": "凉菜",
+          "pinyin": "liángcài",
+          "arabic": "أطباق باردة"
+        },
+        {
+          "hanzi": "汤",
+          "pinyin": "tāng",
+          "arabic": "حساء"
+        }
+      ],
+      "whenAr": "المطاعم والولائم، وأي وجبة فيها أكثر من طبق.",
+      "mistakeAr": "طلب الأرز في أول الوجبة، أو الامتلاء من المقبلات الباردة، أو تفكيك السمكة من غير مراعاة أن الرأس والذيل يُتركان.",
+      "sourceIds": [
+        "S20",
+        "S19"
+      ]
+    },
+    {
+      "id": "cust-021",
+      "order": 21,
+      "section": "table",
+      "titleAr": "الطعام الحلال",
+      "summaryAr": "المسلم في الصين يجد مطاعم 清真 (qīngzhēn) أي الحلال، وأشهرها مطاعم 兰州拉面 (Lánzhōu lāmiàn) المنتشرة في كل مدينة تقريبًا. والمطبخ الحلال في الصين مطبخ 回族 والأقليات المسلمة الأخرى، ويعتمد على لحم الضأن والتوابل، ويخلو من لحم الخنزير وشحمه. والجامعات الصينية فيها عادة مطعم حلال مستقل أو نافذة حلال تُعرف بلوحة 清真.",
+      "terms": [
+        {
+          "hanzi": "清真",
+          "pinyin": "qīngzhēn",
+          "arabic": "حلال"
+        },
+        {
+          "hanzi": "兰州拉面",
+          "pinyin": "Lánzhōu lāmiàn",
+          "arabic": "نودلز لانتشو (مطاعم حلال شائعة)"
+        },
+        {
+          "hanzi": "回族",
+          "pinyin": "Huízú",
+          "arabic": "قومية هوي المسلمة"
+        },
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhūròu",
+          "arabic": "لحم الخنزير"
+        }
+      ],
+      "whenAr": "عند اختيار مطعم، وفي السفر، وفي مطاعم الجامعة.",
+      "mistakeAr": "الاطمئنان إلى كلام غير مؤكد عن الحلال في مطعم بلا علامة 清真؛ والأصح أن تسأل عن 清真 بوضوح، وأن تعرف أن بعض الأطباق الصينية تُطهى بشحم الخنزير حتى لو لم يكن فيها لحم.",
+      "sourceIds": [
+        "S42",
+        "S29"
+      ]
+    },
+    {
+      "id": "cust-022",
+      "order": 22,
+      "section": "gifts",
+      "titleAr": "ماذا تهدي",
+      "summaryAr": "الهديّة المناسبة في الصين معتدلة الثمن وحسنة الاختيار: شاي، فاكهة، حلوى، مأكولات من بلدك، أو شيء لطفل البيت. والهديّة الغالية جدًّا تُحرج لأنها تفرض ردًّا مماثلًا وقد تُرفض. ويُعتنى بالتغليف لأن الشكل أول ما يراه المستقبل، والأحمر والذهبي أفصح عن المناسبة. وتُسلَّم الهديّة بيدين مع كلمة قصيرة.",
+      "terms": [
+        {
+          "hanzi": "礼物",
+          "pinyin": "lǐwù",
+          "arabic": "هديّة"
+        },
+        {
+          "hanzi": "茶叶",
+          "pinyin": "cháyè",
+          "arabic": "أوراق الشاي"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "arabic": "فاكهة"
+        },
+        {
+          "hanzi": "包装",
+          "pinyin": "bāozhuāng",
+          "arabic": "تغليف"
+        }
+      ],
+      "whenAr": "زيارة بيت، عيد، أول لقاء بعميل، شكر بعد خدمة.",
+      "mistakeAr": "تقديم هديّة غالية في أول لقاء عمل فتُقرأ رشوة أو إحراجًا، أو تقديم هديّة بلا تغليف.",
+      "sourceIds": [
+        "S1",
+        "S29"
+      ]
+    },
+    {
+      "id": "cust-023",
+      "order": 23,
+      "section": "gifts",
+      "titleAr": "ما لا يُهدى",
+      "summaryAr": "قائمة المحظورات في الهدايا طويلة وأسبابها لفظية: الساعة 钟 (zhōng) تُشبه 终 أي النهاية، ولذلك 送钟 تُقرأ إيذانًا بالموت؛ والسكاكين والمقصّات تقطع العلاقة 一刀两断؛ والمظلّة 伞 (sǎn) تُشبه 散 أي الفراق؛ والكمّثرى 梨 (lí) تُشبه 离 أي الانفصال؛ والزهور البيضاء والصفراء تُستعمل في الجنائز. ويُضاف إلى ذلك أربع قطع من أي شيء لأن 四 تُشبه 死 أي الموت، والقبّعة الخضراء لأنها تعني في الثقافة الصينية خيانة الزوجة.",
+      "terms": [
+        {
+          "hanzi": "钟",
+          "pinyin": "zhōng",
+          "arabic": "ساعة (لا تُهدى)"
+        },
+        {
+          "hanzi": "伞",
+          "pinyin": "sǎn",
+          "arabic": "مظلّة (لا تُهدى)"
+        },
+        {
+          "hanzi": "梨",
+          "pinyin": "lí",
+          "arabic": "كمّثرى (لا تُهدى)"
+        },
+        {
+          "hanzi": "刀",
+          "pinyin": "dāo",
+          "arabic": "سكين (لا تُهدى)"
+        },
+        {
+          "hanzi": "绿帽子",
+          "pinyin": "lǜ màozi",
+          "arabic": "قبّعة خضراء: رمز خيانة الزوجة"
+        }
+      ],
+      "whenAr": "قبل شراء أي هديّة، وقبل تغليفها، وقبل إرسالها مع شخص آخر.",
+      "mistakeAr": "إهداء طقم ساعات فاخر أو طقم سكاكين لأنه هديّة عملية، أو إهداء باقة بيضاء لمضيفة.",
+      "variantAr": "بعض هذه المحظورات يخفّ عند شباب المدن؛ وأرسخها مسألة الأربع والساعة، والرقم 4 أشدّ حساسية في الجنوب الناطق بالكانتونية.",
+      "sourceIds": [
+        "S18",
+        "S1",
+        "S29"
+      ]
+    },
+    {
+      "id": "cust-024",
+      "order": 24,
+      "section": "gifts",
+      "titleAr": "كيف تُقدَّم الهديّة وتُستلم",
+      "summaryAr": "تُقدَّم الهديّة وتُستلم بكلتا اليدين، مع انحناءة خفيفة أو إيماءة بالرأس. ومن المتوقع أن يرفضها المستقبل مرة أو مرتين من التكلّف قبل أن يقبلها، فتعيد العرض بهدوء من غير إلحاح ثقيل. والتقليد القديم ألا تُفتح الهديّة أمام المهدي، لأن إظهار الشكر للشيء نفسه قد يُقرأ مقارنة بين قيمته وقيمة العلاقة؛ لكن الشباب في المدن صاروا يفتحونها أمام بعضهم بلا حرج.",
+      "terms": [
+        {
+          "hanzi": "双手",
+          "pinyin": "shuāngshǒu",
+          "arabic": "بكلتا اليدين"
+        },
+        {
+          "hanzi": "不用不用",
+          "pinyin": "bú yòng bú yòng",
+          "arabic": "لا داعي، لا داعي (رفض شكلي)"
+        }
+      ],
+      "whenAr": "في البيوت، والمناسبات، ولقاءات العمل، والعيد.",
+      "mistakeAr": "الاستسلام من أول رفض والانصراف بالهديّة، أو الإلحاح الشديد الذي يُحرج، أو الإصرار على فتحها أمام المستقبل.",
+      "variantAr": "قاعدة المرات الثلاث تُذكر كثيرًا في أدلّة الأدب، لكن عدد المرات يختلف بالعلاقة وحجم الهديّة: مع صديق مقرّب تكفي مرة واحدة.",
+      "sourceIds": [
+        "S1",
+        "S34",
+        "S27"
+      ]
+    },
+    {
+      "id": "cust-025",
+      "order": 25,
+      "section": "gifts",
+      "titleAr": "المظاريف الحمراء",
+      "summaryAr": "红包 (hóngbāo) مظروف أحمر فيه نقود، يُعطى في العيد وفي الأعراس وفي المناسبات. وفي رأس السنة يُسمّى 压岁钱 (yāsuìqián) ويُعطيه الكبار للصغار. والمبلغ يكون زوجيًا في العادة لأن الأرقام الفردية تُقترن بالجنائز، ويُتجنَّب الرقم 4 وأي مبلغ فيه 4 مثل 400، ويُستحبّ 8. ومنذ سنوات صار 微信红包 أي المظروف الرقمي على وي تشات شائعًا، ويُتبادل في مجموعات العمل والعائلة.",
+      "terms": [
+        {
+          "hanzi": "红包",
+          "pinyin": "hóngbāo",
+          "arabic": "مظروف أحمر بالنقود"
+        },
+        {
+          "hanzi": "压岁钱",
+          "pinyin": "yāsuìqián",
+          "arabic": "نقود العيد للصغار"
+        },
+        {
+          "hanzi": "微信红包",
+          "pinyin": "Wēixìn hóngbāo",
+          "arabic": "مظروف رقمي على وي تشات"
+        }
+      ],
+      "whenAr": "رأس السنة، الأعراس، مولود جديد، تخرّج، وزيارة أولى لبيت.",
+      "mistakeAr": "إعطاء 400 أو 444، أو فتح المظروف أمام من أعطاه، أو إعطاء مبلغ فردي في عرس من غير معرفة عُرف المنطقة.",
+      "variantAr": "أعراس بعض المناطق والمهجر تفضّل المبالغ الفردية لأنها لا تُقسم، والعُرف يختلف من محافظة إلى أخرى، فالأفضل سؤال من تعرفه.",
+      "sourceIds": [
+        "S12",
+        "S9"
+      ]
+    },
+    {
+      "id": "cust-026",
+      "order": 26,
+      "section": "gifts",
+      "titleAr": "هدايا العمل",
+      "summaryAr": "في العمل تُقدَّم الهدايا بحساب: بعد أن تنشأ العلاقة لا قبلها، وبقيمة معتدلة لا تُحرج، وبلا شعارات شركة بارزة على الشيء. والهديّة الرسمية الشائعة طعام موسمي: كعك القمر في عيد منتصف الخريف، وتقويم أو شاي في رأس السنة. أما النقود أو الهدايا الغالية للموظف فقد تُقرأ رشوة، وكثير من الشركات الصينية والأجنبية يمنعها صراحة في عقود العمل.",
+      "terms": [
+        {
+          "hanzi": "商务礼品",
+          "pinyin": "shāngwù lǐpǐn",
+          "arabic": "هديّة عمل"
+        },
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuèbǐng",
+          "arabic": "كعك القمر"
+        },
+        {
+          "hanzi": "名片",
+          "pinyin": "míngpiàn",
+          "arabic": "بطاقة العمل"
+        }
+      ],
+      "whenAr": "زيارات العمل، بعد توقيع اتفاق، وفي أعياد الشركاء.",
+      "mistakeAr": "تقديم هديّة غالية في أول اجتماع، أو تقديمها أمام الجماعة فيُحرج المستقبل، أو تقديم نقود.",
+      "sourceIds": [
+        "S20",
+        "S29"
+      ]
+    },
+    {
+      "id": "cust-027",
+      "order": 27,
+      "section": "symbols",
+      "titleAr": "الرقم 4",
+      "summaryAr": "الرقم 4 (四 sì) يُتجنَّب لأن نطقه قريب من 死 (sǐ) أي الموت. لذلك تُحذف الطوابق الرابعة في كثير من الأبنية ويُستبدل بها 3A و3B، وتُتجنَّب أرقام الهواتف واللوحات التي فيها 4 أو 14 أو 24. والحساسية أشدّ في الجنوب الناطق بالكانتونية وفي الأجيال الأكبر، وكثير من الشباب لا يعبأ بها، لكن الأبنية والمستشفيات ما زالت تحترمها.",
+      "terms": [
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "arabic": "أربعة"
+        },
+        {
+          "hanzi": "死",
+          "pinyin": "sǐ",
+          "arabic": "موت"
+        }
+      ],
+      "whenAr": "اختيار رقم غرفة أو طابق، وإهداء عدد من الأشياء، واختيار أرقام الهاتف واللوحات.",
+      "mistakeAr": "إهداء أربع قطع من شيء، أو حجز غرفة 4 لضيف صيني من غير سؤال، أو المزاح بشأن الرقم.",
+      "variantAr": "الحساسية تختلف بالمنطقة والجيل: أقوى في هونغ كونغ وغوانغدونغ، وأضعف بين شباب المدن الشمالية.",
+      "sourceIds": [
+        "S10",
+        "S17",
+        "S9"
+      ]
+    },
+    {
+      "id": "cust-028",
+      "order": 28,
+      "section": "symbols",
+      "titleAr": "8 و6 و9",
+      "summaryAr": "الرقم 8 (八 bā) محبوب لأن نطقه قريب من 发 (fā) أي الازدهار، ولهذا تُدفع أموال في أرقام الهواتف واللوحات التي تكثر فيها الثمانيات. والرقم 6 (六 liù) يُقترن بالسير الحسن 顺 (shùn)، ومنه 六六大顺 أي كل شيء على ما يُرام. والرقم 9 (九 jiǔ) يُقترن بالدوام 久 (jiǔ)، ولذلك يُستحبّ في الأعراس والعلاقات. ومن التوليفات الشائعة 168 أي طريق الازدهار، و520 و1314 في المراسلات.",
+      "terms": [
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "arabic": "ثمانية (ازدهار)"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "arabic": "ستة (سير حسن)"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "arabic": "تسعة (دوام)"
+        },
+        {
+          "hanzi": "六六大顺",
+          "pinyin": "liù liù dà shùn",
+          "arabic": "كل شيء على ما يُرام"
+        }
+      ],
+      "whenAr": "اختيار موعد، رقم، سعر، أو مبلغ في هديّة، وفي التهاني.",
+      "mistakeAr": "الظنّ أن رقمًا بعينه يجلب الحظ في كل سياق، أو دفع مبلغ كبير مقابل رقم من غير فهم أن الأمر عُرف اجتماعي لا قاعدة.",
+      "sourceIds": [
+        "S9",
+        "S17"
+      ]
+    },
+    {
+      "id": "cust-029",
+      "order": 29,
+      "section": "symbols",
+      "titleAr": "الأحمر والأبيض والأسود",
+      "summaryAr": "الأحمر لون الفرح والحظ: يُلبس في الأعراس ورأس السنة، ويُغلَّف به المظروف، ويُزيّن به البيت. والأبيض والأسود لونا الحداد: يُلبسان في الجنائز، والزهور البيضاء للتعزية لا للتهنئة. لذلك يُعدّ لبس الأبيض في عرس أو الأحمر في جنازة خطأً فادحًا لا مجرد ذوق شخصي. والكتابة بالحبر الأحمر بأسماء الناس من المحظورات القديمة لأنها تُشبه شطب الاسم.",
+      "terms": [
+        {
+          "hanzi": "红色",
+          "pinyin": "hóngsè",
+          "arabic": "أحمر: فرح وحظ"
+        },
+        {
+          "hanzi": "白色",
+          "pinyin": "báisè",
+          "arabic": "أبيض: حداد"
+        },
+        {
+          "hanzi": "黑色",
+          "pinyin": "hēisè",
+          "arabic": "أسود: حداد ورسمية صارمة"
+        }
+      ],
+      "whenAr": "الأعراس، الجنائز، العيد، الزيارات، وتغليف الهدايا.",
+      "mistakeAr": "لبس أبيض كامل في عرس، أو أحمر في عزاء، أو تغليف هديّة فرح بورق أبيض أو أسود.",
+      "sourceIds": [
+        "S11",
+        "S1",
+        "S31"
+      ]
+    },
+    {
+      "id": "cust-030",
+      "order": 30,
+      "section": "symbols",
+      "titleAr": "الأزواج والرموز الصوتية",
+      "summaryAr": "الصينيون يحبّون الأزواج: هديّة من قطعتين أفضل من قطعة، والعدد الزوجي أفصح عن الاكتمال. ولكل شيء رمزه الصوتي: 鱼 السمكة تُشبه 余 أي الفائض، و蝙蝠 الخفّاش تُشبه 福 أي الحظ، و苹果 التفاحة تُشبه 平安 أي السلامة، والرمان يُرمز لكثرة الأولاد. ومن أشهر الرموز قلب حرف 福 (fú) على الأبواب والخزائن، لأن 倒 (dào) أي مقلوب تُشبه 到 (dào) أي وصل، فيُقرأ «وصل الحظ».",
+      "terms": [
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "arabic": "سمكة: الفائض"
+        },
+        {
+          "hanzi": "福",
+          "pinyin": "fú",
+          "arabic": "حظ/بركة"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "arabic": "تفاحة: السلامة"
+        },
+        {
+          "hanzi": "双",
+          "pinyin": "shuāng",
+          "arabic": "زوج/مزدوج"
+        }
+      ],
+      "whenAr": "الأعياد، الأعراس، تزيين البيت، واختيار الهدايا.",
+      "mistakeAr": "إهداء قطعة واحدة حيث يُتوقّع زوج، أو إهداء تفاحة واحدة في مناسبة تُطلب فيها الوفرة.",
+      "sourceIds": [
+        "S2",
+        "S9"
+      ]
+    },
+    {
+      "id": "cust-031",
+      "order": 31,
+      "section": "symbols",
+      "titleAr": "本命年: سنة البرج",
+      "summaryAr": "本命年 (běnmìngnián) هي السنة التي يوافق فيها برجك الصيني سنةً جديدة، أي كل اثنتي عشرة سنة. ويُقال إنها سنة اختبارات ومصاعب لأن صاحبها يخالف 太岁 (Tàisuì)، ولذلك يلبس كثيرون في الصين ملابس داخلية حمراء أو حزامًا أحمر أو جوارب حمراء، ويُقال إن الأحمر يدفع السوء. وهي عادة شعبية لا قاعدة دينية، يلتزم بها بعض الناس ولا يعبأ بها آخرون.",
+      "terms": [
+        {
+          "hanzi": "本命年",
+          "pinyin": "běnmìngnián",
+          "arabic": "سنة البرج (كل 12 سنة)"
+        },
+        {
+          "hanzi": "生肖",
+          "pinyin": "shēngxiào",
+          "arabic": "البرج الصيني"
+        },
+        {
+          "hanzi": "太岁",
+          "pinyin": "Tàisuì",
+          "arabic": "تاي سوي (قوة فلكية في المعتقد الشعبي)"
+        }
+      ],
+      "whenAr": "في السنة الموافقة لبرجك، ورأس السنة الصينية، وفي الأعراس والانتقالات الكبيرة.",
+      "mistakeAr": "الاعتقاد بأنها قاعدة يلتزم بها الجميع، أو الاستغراب من صيني لا يلبس الأحمر؛ والأصح أن تسأل صديقك إن كان يهتم بها.",
+      "variantAr": "الالتزام يختلف بالعائلة والمنطقة والعمر، وأشيع بين الأجيال الأكبر وفي الأرياف.",
+      "sourceIds": [
+        "S30",
+        "S35"
+      ]
+    },
+    {
+      "id": "cust-032",
+      "order": 32,
+      "section": "festivals",
+      "titleAr": "عيد الربيع 春节",
+      "summaryAr": "春节 (Chūnjié) رأس السنة الصينية وأهم عيد في البلاد. يبدأ من ليلة رأس السنة ويستمر خمسة عشر يومًا حتى عيد الفوانيس، وأول أيامه هو أول قمر جديد بين 21 يناير و20 فبراير (6 فبراير 2027). وتُنظَّف البيوت قبل العيد، وتُعلَّق المزدوجات الحمراء 春联 وحرف 福، ويجتمع الناس على عشاء اللمة، ويتنقّلون بين الأقارب للتهنئة. وهو عطلة رسمية وأطول عطلة في السنة.",
+      "terms": [
+        {
+          "hanzi": "春节",
+          "pinyin": "Chūnjié",
+          "arabic": "عيد الربيع (رأس السنة)"
+        },
+        {
+          "hanzi": "春联",
+          "pinyin": "chūnlián",
+          "arabic": "مزدوجات العيد الحمراء"
+        },
+        {
+          "hanzi": "除夕",
+          "pinyin": "chúxī",
+          "arabic": "ليلة رأس السنة"
+        },
+        {
+          "hanzi": "过年",
+          "pinyin": "guònián",
+          "arabic": "إحياء العيد"
+        }
+      ],
+      "phrase": {
+        "hanzi": "新年快乐！",
+        "pinyin": "xīnnián kuàilè",
+        "arabic": "سنة جديدة سعيدة!"
+      },
+      "whenAr": "من ليلة رأس السنة إلى اليوم الخامس عشر من الشهر الأول القمري.",
+      "mistakeAr": "حسابه في تاريخ ميلادي ثابت، أو الظنّ أن كل الصين تُطلق المفرقعات؛ فمعظم المدن الكبرى منعتها لأسباب تتعلّق بالهواء والسلامة.",
+      "sourceIds": [
+        "S3",
+        "S2",
+        "S36",
+        "S38"
+      ]
+    },
+    {
+      "id": "cust-033",
+      "order": 33,
+      "section": "festivals",
+      "titleAr": "عشاء اللمة 年夜饭",
+      "summaryAr": "年夜饭 أي عشاء اللمة هو أهم وجبة في السنة، وفيه يجتمع البيت كله على مائدة واحدة. وفي الشمال تُؤكل الزلابية 饺子 (jiǎozi) لأن نطقها يُشبه 交子 أي لحظة انتقال السنة، وفي الجنوب تُؤكل كرات الأرز الحلوة 汤圆 (tāngyuán) رمزًا للاجتماع، ويُقدَّم 年糕 أي كعك العام للارتفاع والتقدّم. والسمكة 鱼 لا تغيب لأن اسمها يُشبه 余 أي الفائض. وبعد العشاء يسهر الناس 守岁 (shǒusuì) أي يحرسون السنة حتى منتصف الليل أو الفجر.",
+      "terms": [
+        {
+          "hanzi": "年夜饭",
+          "pinyin": "niányèfàn",
+          "arabic": "عشاء ليلة رأس السنة"
+        },
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎozi",
+          "arabic": "زلابية صينية"
+        },
+        {
+          "hanzi": "年糕",
+          "pinyin": "niángāo",
+          "arabic": "كعك العام (ارتفاع وتقدّم)"
+        },
+        {
+          "hanzi": "守岁",
+          "pinyin": "shǒusuì",
+          "arabic": "السهر حتى منتصف الليل"
+        }
+      ],
+      "whenAr": "ليلة رأس السنة القمرية، في البيت أو في مطعم مع العائلة.",
+      "mistakeAr": "دعوة نفسك إلى عشاء عائلي، أو ترتيب موعد عمل في تلك الليلة، أو الاستهانة برمزية السمكة أمام من يعرفها.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "cust-034",
+      "order": 34,
+      "section": "festivals",
+      "titleAr": "زيارات العيد 拜年",
+      "summaryAr": "拜年 (bàinián) زيارات التهنئة في رأس السنة: يبدأ الناس بالأكبر سنًّا ثم الأقارب ثم الجيران والزملاء، والزيارة قصيرة عادة مع شاي وحلوى. والتهاني الشائعة 新年快乐 أي سنة جديدة سعيدة، و恭喜发财 أي مبارك الثراء، و万事如意 أي كل شيء كما تحب. ومنذ سنوات صارت التهاني تُرسل على وي تشات برسائل وصور ومظاريف حمراء رقمية، وهو ما حلّ محلّ كثير من الزيارات في المدن.",
+      "terms": [
+        {
+          "hanzi": "拜年",
+          "pinyin": "bàinián",
+          "arabic": "زيارات التهنئة"
+        },
+        {
+          "hanzi": "恭喜发财",
+          "pinyin": "gōngxǐ fācái",
+          "arabic": "مبارك الثراء"
+        },
+        {
+          "hanzi": "万事如意",
+          "pinyin": "wànshì rúyì",
+          "arabic": "كل شيء كما تحب"
+        }
+      ],
+      "whenAr": "من اليوم الأول إلى اليوم الخامس عشر من الشهر الأول، وأكثرها ازدحامًا الأيام الأولى.",
+      "mistakeAr": "إرسال تهاني عيد في غير موعده، كأن تُرسل تهاني منتصف الخريف في رأس السنة، أو تهنئة قبل حلول اليوم الأول.",
+      "sourceIds": [
+        "S3",
+        "S2"
+      ]
+    },
+    {
+      "id": "cust-035",
+      "order": 35,
+      "section": "festivals",
+      "titleAr": "عيد الفوانيس 元宵节",
+      "summaryAr": "عيد الفوانيس 元宵节 (Yuánxiāojié) هو اليوم الخامس عشر من الشهر الأول، وأول ليلة قمر مكتمل في السنة، ويُغلق احتفالات رأس السنة. وتُعلَّق الفوانيس وتُحلّ الألغاز المكتوبة عليها 猜灯谜 (cāi dēngmí)، وتُؤكل كرات الأرز المحشوّة: تُسمّى 汤圆 (tāngyuán) في الجنوب و元宵 (yuánxiāo) في الشمال، والفرق في طريقة الصنع لا في المعنى. وتُقام في بعض المدن عروض رقصة الأسد والتنين.",
+      "terms": [
+        {
+          "hanzi": "元宵节",
+          "pinyin": "Yuánxiāojié",
+          "arabic": "عيد الفوانيس"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāngyuán",
+          "arabic": "كرات أرز حلوة (الجنوب)"
+        },
+        {
+          "hanzi": "元宵",
+          "pinyin": "yuánxiāo",
+          "arabic": "كرات أرز (الشمال)"
+        },
+        {
+          "hanzi": "猜灯谜",
+          "pinyin": "cāi dēngmí",
+          "arabic": "حلّ ألغاز الفوانيس"
+        }
+      ],
+      "whenAr": "اليوم الخامس عشر من الشهر الأول القمري (20 فبراير 2027).",
+      "mistakeAr": "الظنّ أنها عطلة رسمية؛ فهي ليست في قائمة الأعياد الرسمية السبعة في الصين، ويعمل الناس فيها.",
+      "sourceIds": [
+        "S4",
+        "S38"
+      ]
+    },
+    {
+      "id": "cust-036",
+      "order": 36,
+      "section": "festivals",
+      "titleAr": "يوم زيارة القبور 清明节",
+      "summaryAr": "清明节 (Qīngmíngjié) يوم زيارة القبور، ويوافق 4 أو 5 أو 6 أبريل (5 أبريل 2027)، أي بعد الاعتدال الربيعي بخمسة عشر يومًا. وتُنظَّف القبور وتُقدَّم القرابين ويُحرق الورق المذهّب 纸钱 (zhǐqián) والقرابين الورقية، ويُؤكل 青团 أي كرات العشب الخضراء في بعض المناطق. وهو عطلة رسمية منذ 2008، وتُمنع النار في كثير من المدن فتستبدل بالورق المذهّب بزهور أو بعروض رقمية.",
+      "terms": [
+        {
+          "hanzi": "清明节",
+          "pinyin": "Qīngmíngjié",
+          "arabic": "يوم زيارة القبور"
+        },
+        {
+          "hanzi": "扫墓",
+          "pinyin": "sǎo mù",
+          "arabic": "تنظيف القبر وزيارته"
+        },
+        {
+          "hanzi": "纸钱",
+          "pinyin": "zhǐqián",
+          "arabic": "نقود ورقية تُحرق للأجداد"
+        },
+        {
+          "hanzi": "青团",
+          "pinyin": "qīngtuán",
+          "arabic": "كرات العشب الخضراء"
+        }
+      ],
+      "whenAr": "أوائل أبريل، وأكثر الازدحام في عطلة اليوم نفسه.",
+      "mistakeAr": "إرسال تهانٍ سعيدة أو بطاقة فرح في هذا اليوم، أو لبس ملابس زاهية في المقابر، أو التصوير عند القبور بلا إذن.",
+      "variantAr": "العادة تختلف بين المدن والأرياف: في الأرياف ما زال الحرق والقرابين قائمًا، وفي المدن الكبرى تُستبدل بعروض بسيطة.",
+      "sourceIds": [
+        "S5",
+        "S37",
+        "S31"
+      ]
+    },
+    {
+      "id": "cust-037",
+      "order": 37,
+      "section": "festivals",
+      "titleAr": "عيد قوارب التنين 端午节",
+      "summaryAr": "端午节 (Duānwǔjié) في اليوم الخامس من الشهر الخامس القمري (9 يونيو 2027)، ويُقترن بالشاعر 屈原 (Qū Yuán) الذي غرق في النهر، فصار الناس يرمون الأرز في الماء ويُجرون سباقات القوارب بحثًا عنه. ومن عاداته أكل 粽子 (zòngzi) أي الأرز الملفوف بورق الخيزران، وسباق قوارب التنين، وتعليق 艾草 أي الشيح على الأبواب لطرد الأرواح والحشرات، ولبس الخيوط الملوّنة. وهو عطلة رسمية في الصين.",
+      "terms": [
+        {
+          "hanzi": "端午节",
+          "pinyin": "Duānwǔjié",
+          "arabic": "عيد قوارب التنين"
+        },
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòngzi",
+          "arabic": "أرز ملفوف بورق الخيزران"
+        },
+        {
+          "hanzi": "屈原",
+          "pinyin": "Qū Yuán",
+          "arabic": "الشاعر تشو يوان"
+        },
+        {
+          "hanzi": "赛龙舟",
+          "pinyin": "sài lóngzhōu",
+          "arabic": "سباق قوارب التنين"
+        }
+      ],
+      "whenAr": "اليوم الخامس من الشهر الخامس القمري.",
+      "mistakeAr": "تصديق القاعدة المنتشرة على الإنترنت بأن الواجب أن تقول 端午安康 فقط ولا تقول 端午快乐؛ فهي عُرف شبكي ظهر بعد 2015 ولا أصل له، وقد فنّده باحثون وصحف صينية.",
+      "sourceIds": [
+        "S6",
+        "S43",
+        "S44"
+      ]
+    },
+    {
+      "id": "cust-038",
+      "order": 38,
+      "section": "festivals",
+      "titleAr": "عيد منتصف الخريف 中秋节",
+      "summaryAr": "中秋节 (Zhōngqiūjié) عيد منتصف الخريف في اليوم الخامس عشر من الشهر الثامن القمري (15 سبتمبر 2027)، وهو عيد الحصاد واللمة تحت القمر المكتمل. وتُؤكل كعكات القمر 月饼 (yuèbǐng) وتُهدى في علب أنيقة، وتُعلَّق الفوانيس، وتُروى حكاية 嫦娥 (Cháng é) التي صعدت إلى القمر. وهو عطلة رسمية، وتُتبادل فيه علب الكعك بين الأهل والزملاء والشركاء حتى إن العلب تدور بين البيوت أكثر مما تُؤكل.",
+      "terms": [
+        {
+          "hanzi": "中秋节",
+          "pinyin": "Zhōngqiūjié",
+          "arabic": "عيد منتصف الخريف"
+        },
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuèbǐng",
+          "arabic": "كعكة القمر"
+        },
+        {
+          "hanzi": "嫦娥",
+          "pinyin": "Cháng é",
+          "arabic": "تشانغ آه، إلهة القمر"
+        },
+        {
+          "hanzi": "团圆",
+          "pinyin": "tuányuán",
+          "arabic": "لمة الشمل"
+        }
+      ],
+      "whenAr": "اليوم الخامس عشر من الشهر الثامن القمري، في سبتمبر عادة.",
+      "mistakeAr": "أكل الكعكة كاملة بلا تقطيع في مجلس؛ العادة أن تُقطع إلى قطع صغيرة وتُوزّع لأن الكعكة رمز الاجتماع لا وجبة فردية.",
+      "sourceIds": [
+        "S7",
+        "S38"
+      ]
+    },
+    {
+      "id": "cust-039",
+      "order": 39,
+      "section": "festivals",
+      "titleAr": "العيد الوطني 国庆节",
+      "summaryAr": "国庆节 (Guóqìngjié) في الأول من أكتوبر، ذكرى إعلان جمهورية الصين الشعبية عام 1949. وتُرفع الأعلام على البيوت والمحلات، وتُقام في بعض السنوات عروض عسكرية كبيرة في بكين، وتُبثّ احتفالات في المحافظات. وهو بداية 黄金周 أي الأسبوع الذهبي: عطلة متصلة سبعة أيام تسافر فيها البلاد كلها تقريبًا.",
+      "terms": [
+        {
+          "hanzi": "国庆节",
+          "pinyin": "Guóqìngjié",
+          "arabic": "العيد الوطني"
+        },
+        {
+          "hanzi": "黄金周",
+          "pinyin": "huángjīnzhōu",
+          "arabic": "الأسبوع الذهبي"
+        },
+        {
+          "hanzi": "天安门",
+          "pinyin": "Tiān'ānmén",
+          "arabic": "بوابة السلام السماوي"
+        }
+      ],
+      "whenAr": "من 1 إلى 7 أكتوبر عادة، وقد تتغيّر أيامه بحسب قرار 调休 السنوي.",
+      "mistakeAr": "ترتيب سفر أو اجتماع عمل في هذه الأيام بلا حجز مبكر؛ فوسائل النقل والفنادق والمعالم تمتلئ.",
+      "sourceIds": [
+        "S8",
+        "S38"
+      ]
+    },
+    {
+      "id": "cust-040",
+      "order": 40,
+      "section": "festivals",
+      "titleAr": "调休 و春运: إيقاع السنة",
+      "summaryAr": "الصين تُعيد ترتيب أيام العمل حول الأعياد بما يُسمّى 调休 (tiáoxiū): تُمدّ العطلة القصيرة إلى أسبوع متصل بنقل أيام راحة من نهاية الأسبوع، ثم يُعمل في أيام سبت أو أحد أخرى بدلًا منها. ونتيجة ذلك أن التقويم الميلادي لا يكفي لمعرفة أيام العمل، بل يُقرأ من إعلان الحكومة في نهاية كل سنة. وفي رأس السنة يُضاف إلى ذلك 春运 (Chūnyùn) أي موسم السفر الكبير: نحو أربعين يومًا تُسافر فيها مئات الملايين، وكان المتوقع في 2026 نحو 539 مليون رحلة.",
+      "terms": [
+        {
+          "hanzi": "调休",
+          "pinyin": "tiáoxiū",
+          "arabic": "تعديل أيام الراحة"
+        },
+        {
+          "hanzi": "春运",
+          "pinyin": "Chūnyùn",
+          "arabic": "موسم سفر رأس السنة"
+        },
+        {
+          "hanzi": "假期",
+          "pinyin": "jiàqī",
+          "arabic": "عطلة"
+        }
+      ],
+      "whenAr": "قبل كل عطلة كبرى، وقبل حجز تذاكر أو ترتيب زيارة.",
+      "mistakeAr": "افتراض أن العطلة تبدأ وتنتهي في اليوم نفسه كل سنة، أو حجز تذكرة في أول أيام 春运 من غير حجز مبكر.",
+      "sourceIds": [
+        "S25",
+        "S26",
+        "S14"
+      ]
+    },
+    {
+      "id": "cust-041",
+      "order": 41,
+      "section": "festivals",
+      "titleAr": "أعياد أصغر: 七夕 و重阳 و冬至",
+      "summaryAr": "إلى جانب الأعياد الكبرى أعياد صغيرة يعرفها كل صيني. 七夕 (Qīxī) في سابع يوم من الشهر السابع، وهو عيد العاشقين المستمد من حكاية راعي البقر والحائك، وقد صار في السنوات الأخيرة مناسبة تجارية شبيهة بعيد الحب. و重阳 (Chóngyáng) في تاسع يوم من الشهر التاسع، وفيه يُصعد إلى المرتفعات ويُزار الكبار ويُشرب نبيذ الأقحوان، وصار يُسمّى يوم المسنّين. و冬至 (Dōngzhì) يوم الانقلاب الشتوي، وفيه تُؤكل الزلابية في الشمال وكرات الأرز في الجنوب.",
+      "terms": [
+        {
+          "hanzi": "七夕",
+          "pinyin": "Qīxī",
+          "arabic": "ليلة العاشقين"
+        },
+        {
+          "hanzi": "重阳节",
+          "pinyin": "Chóngyángjié",
+          "arabic": "عيد التسعة المزدوجة (يوم المسنّين)"
+        },
+        {
+          "hanzi": "冬至",
+          "pinyin": "Dōngzhì",
+          "arabic": "الانقلاب الشتوي"
+        }
+      ],
+      "whenAr": "مواعيدها قمرية، فتتغيّر كل سنة في التقويم الميلادي.",
+      "mistakeAr": "الخلط بين 七夕 وعيد الحب الرسمي، أو الظنّ أن 冬至 عيد عام؛ فهو مناسبة عائلية عند كثيرين لا عطلة رسمية.",
+      "sourceIds": [
+        "S39",
+        "S40",
+        "S41"
+      ]
+    },
+    {
+      "id": "cust-042",
+      "order": 42,
+      "section": "taboos",
+      "titleAr": "الإشارة والنداء بالإصبع",
+      "summaryAr": "الإشارة بإصبع السبابة إلى شخص عيبٌ صريح، ويُستعمل بدلها كفّ مفتوح أو إيماءة بالرأس. والنداء بإصبع مرفوع إلى أعلى يُستعمل للحيوانات لا للناس، والنداء المهذّب يكون بكفّ مفتوح إلى أسفل مع تحريك الأصابع. ويُروى في الفولكلور أن الإشارة إلى القمر تُنقص أذنك، وتفسير الباحثين أن الحكاية وُضعت لتعليم الأطفال أن الإشارة عيب.",
+      "terms": [
+        {
+          "hanzi": "指",
+          "pinyin": "zhǐ",
+          "arabic": "يُشير بإصبعه"
+        },
+        {
+          "hanzi": "招手",
+          "pinyin": "zhāo shǒu",
+          "arabic": "يُنادي بيده"
+        }
+      ],
+      "whenAr": "في الشارع، والمحاضرات، والمطاعم، وأي مجلس.",
+      "mistakeAr": "الإشارة إلى شخص أو إلى طبق أو إلى القمر بالسبابة، أو مناداة نادل بإصبع مرفوع.",
+      "sourceIds": [
+        "S31",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-043",
+      "order": 43,
+      "section": "taboos",
+      "titleAr": "التسليم بيد واحدة",
+      "summaryAr": "القاعدة العامة أن يُعطى ويُستلم كل شيء بكلتا اليدين: الهديّة، البطاقة، الكأس، الورقة، والنقود أحيانًا. واليد الواحدة تُقرأ استعجالًا أو قلّة اهتمام، وبكلتا اليدين يظهر الاحترام. وفي تبادل بطاقات العمل تُقدَّم البطاقة بيدين ويُنظر فيها لحظة قبل وضعها.",
+      "terms": [
+        {
+          "hanzi": "双手",
+          "pinyin": "shuāngshǒu",
+          "arabic": "بكلتا اليدين"
+        },
+        {
+          "hanzi": "递",
+          "pinyin": "dì",
+          "arabic": "يُناول، يُسلّم"
+        }
+      ],
+      "whenAr": "في العمل، وفي البيوت، وفي أي تبادل مع من هو أكبر سنًّا أو مقامًا.",
+      "mistakeAr": "تسليم بطاقة أو هديّة بيد واحدة، أو أخذها بيد واحدة وسحبها سريعًا.",
+      "sourceIds": [
+        "S1",
+        "S20"
+      ]
+    },
+    {
+      "id": "cust-044",
+      "order": 44,
+      "section": "taboos",
+      "titleAr": "خرافات الليل والمحظورات الصغيرة",
+      "summaryAr": "في الفولكلور الصيني مجموعة محظورات صغيرة يُروى أنها تجلب سوءًا: الصفير ليلًا يجذب الأرواح، ونشر الثياب ليلًا أو تقليم الأظافر ليلًا مكروه، وكتابة اسمك بالحبر الأحمر تُقصّر عمرك، والإشارة إلى القمر تقطع أذنك. ويقول الباحثون في الفولكلور إن هذه الحكايات وُضعت لتعليم الأطفال آدابًا عملية أكثر من كونها عقائد: لا تصفّر في الليل، لا تخرج في وقت متأخر، لا تكتب اسمك بحبر يُشبه حبر الشطب.",
+      "terms": [
+        {
+          "hanzi": "忌讳",
+          "pinyin": "jìhuì",
+          "arabic": "محظور/مكروه"
+        },
+        {
+          "hanzi": "迷信",
+          "pinyin": "míxìn",
+          "arabic": "خرافة"
+        },
+        {
+          "hanzi": "风水",
+          "pinyin": "fēngshuǐ",
+          "arabic": "الفنغ شوي"
+        }
+      ],
+      "whenAr": "في البيوت مع الأجيال الأكبر، وفي القرى، وفي حديث الأطفال.",
+      "mistakeAr": "التعامل معها كقواعد دينية يلتزم بها كل الصينيين، أو السخرية منها أمام من يوقّرها من كبار السن.",
+      "variantAr": "الالتزام بها يختلف بالعائلة والمنطقة والعمر، وكثير من شباب المدن يعدّها حكايات قديمة.",
+      "sourceIds": [
+        "S31"
+      ]
+    },
+    {
+      "id": "cust-045",
+      "order": 45,
+      "section": "taboos",
+      "titleAr": "الجنائز والعزاء",
+      "summaryAr": "في الجنازة يُلبس الأبيض والأسود، ويُمنع الأحمر لأنه لون الفرح. ويُقدَّم العزاء بالنقود في مظروف أبيض أو بمبلغ فردي في العادة، لأن الأرقام الفردية تُقترن بالموت في هذا السياق، ولذلك يُقال إن أرقام الأعراس زوجية وأرقام العزاء فردية. ويُتجنَّب الضحك والتصوير والملابس الزاهية، وتُرفع التهاني السعيدة من الكلام.",
+      "terms": [
+        {
+          "hanzi": "葬礼",
+          "pinyin": "zànglǐ",
+          "arabic": "جنازة"
+        },
+        {
+          "hanzi": "白色",
+          "pinyin": "báisè",
+          "arabic": "أبيض: لون الحداد"
+        },
+        {
+          "hanzi": "节哀",
+          "pinyin": "jié āi",
+          "arabic": "عزاء: خفّف الله حزنك"
+        }
+      ],
+      "whenAr": "الجنائز، العزاء، وزيارة أهل المتوفّى، وكذلك في يوم زيارة القبور.",
+      "mistakeAr": "لبس الأحمر أو الملابس الزاهية في جنازة، أو إرسال تهانٍ سعيدة، أو إعطاء مبلغ زوجي فيه 4 في العزاء.",
+      "variantAr": "العُرف يختلف بين المناطق، وبعض العائلات تفضّل الزهور البيضاء أو الصدقات بدل النقود.",
+      "sourceIds": [
+        "S11",
+        "S12",
+        "S31"
+      ]
+    },
+    {
+      "id": "cust-046",
+      "order": 46,
+      "section": "business",
+      "titleAr": "بطاقات العمل",
+      "summaryAr": "بطاقة العمل جزء من اللقاء الرسمي: تُقدَّم بكلتا اليدين ويُستلم بكلتا اليدين، وتُقرأ لحظة قبل وضعها في الجيب أو الحافظة. وتُعطى أولًا للأعلى مقامًا في الطرف الآخر ثم تنزل بالترتيب. ويُستحسن أن يكون على البطاقة وجه صيني، لأن الاسم والمنصب الصينيين يسهّلان على الآخر معرفة كيف يناديك.",
+      "terms": [
+        {
+          "hanzi": "名片",
+          "pinyin": "míngpiàn",
+          "arabic": "بطاقة العمل"
+        },
+        {
+          "hanzi": "职位",
+          "pinyin": "zhíwèi",
+          "arabic": "المنصب الوظيفي"
+        }
+      ],
+      "whenAr": "أول لقاء عمل، المؤتمرات، وزيارات الشركات.",
+      "mistakeAr": "تسليم البطاقة بيد واحدة ثم وضعها في الجيب من غير نظر، أو تقديمها للأصغر قبل الأكبر.",
+      "sourceIds": [
+        "S20"
+      ]
+    },
+    {
+      "id": "cust-047",
+      "order": 47,
+      "section": "business",
+      "titleAr": "التسلسل الهرمي والألقاب",
+      "summaryAr": "في العمل الصيني ترتيب واضح: الأقدم مقامًا يتكلّم أولًا ويُقدّم فريقه، والأصغر لا يخالفه أمام الآخرين إلا إذا سُئل. ويُنادى الناس بلقبهم الوظيفي بعد اسم العائلة: 王经理 أي المدير وانغ، و李总 أي الرئيس لي. والمقاعد في الاجتماع تُرتَّب بالمنصب، وكذلك ترتيب الدخول والتقديم.",
+      "terms": [
+        {
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "arabic": "مدير"
+        },
+        {
+          "hanzi": "老板",
+          "pinyin": "lǎobǎn",
+          "arabic": "الرئيس/صاحب العمل"
+        },
+        {
+          "hanzi": "领导",
+          "pinyin": "lǐngdǎo",
+          "arabic": "المسؤول الأعلى"
+        }
+      ],
+      "whenAr": "الاجتماعات، المراسلات، والمآدب الرسمية.",
+      "mistakeAr": "مخاطبة مدير بالاسم الأول، أو إظهار تفوّق معرفي على كبير القوم أمام فريقه.",
+      "sourceIds": [
+        "S20",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-048",
+      "order": 48,
+      "section": "business",
+      "titleAr": "الاجتماعات والمواعيد",
+      "summaryAr": "الاجتماع في الصين يشبه اجتماعات الشركات في أي مكان مع احتفال أكبر بالشكل: وصول في الوقت أو قبله، ولباس رسمي عند الشك، وتقديم الفريق بالترتيب، وأوراق بالصينية إن أمكن. ويُتجنَّب ترتيب أي عمل في رأس السنة أو الأسبوع الذهبي حول العيد الوطني. والقرارات في كثير من الشركات تُتّخذ خارج القاعة، فاجتماع ثانٍ بلا نتيجة لا يعني بالضرورة رفضًا.",
+      "terms": [
+        {
+          "hanzi": "会议",
+          "pinyin": "huìyì",
+          "arabic": "اجتماع"
+        },
+        {
+          "hanzi": "准时",
+          "pinyin": "zhǔnshí",
+          "arabic": "في الموعد"
+        },
+        {
+          "hanzi": "合同",
+          "pinyin": "hétong",
+          "arabic": "عقد"
+        }
+      ],
+      "whenAr": "الاجتماعات الرسمية، المفاوضات، والزيارات الميدانية.",
+      "mistakeAr": "التأخر، أو ترتيب اجتماع في العطلة الكبرى، أو تفسير الصمت في الاجتماع على أنه موافقة.",
+      "sourceIds": [
+        "S20",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-049",
+      "order": 49,
+      "section": "business",
+      "titleAr": "مآدب العمل",
+      "summaryAr": "كثير من العمل يُنجز على المائدة: المضيف يختار الأطباق والمقاعد، والطعام يصل متتابعًا، والوليمة تُختَم بطبق أساسي ثم حلوى. والمضيف هو من يدفع، والضيف يُظهر رغبة في الدفع مرة أو مرتين ثم يقبل. ويُتّبع المضيف في ترتيب النخب وسرعته، ولا يُشرب قبل النخب ولا وحده.",
+      "terms": [
+        {
+          "hanzi": "宴请",
+          "pinyin": "yànqǐng",
+          "arabic": "مأدبة"
+        },
+        {
+          "hanzi": "敬酒",
+          "pinyin": "jìngjiǔ",
+          "arabic": "نخب احترام"
+        },
+        {
+          "hanzi": "干杯",
+          "pinyin": "gānbēi",
+          "arabic": "أفرغ الكأس"
+        }
+      ],
+      "whenAr": "بعد اجتماع، عند توقيع اتفاق، وفي زيارة عميل.",
+      "mistakeAr": "طلب أطباق بنفسك، أو الشرب قبل النخب، أو الإصرار على دفع الفاتورة حتى تُحرج المضيف.",
+      "sourceIds": [
+        "S33",
+        "S20",
+        "S1"
+      ]
+    },
+    {
+      "id": "cust-050",
+      "order": 50,
+      "section": "business",
+      "titleAr": "التفاوض والأسلوب غير المباشر",
+      "summaryAr": "التفاوض الصيني يبدأ ببناء الثقة لا بالأرقام: تعريف، ثم طعام، ثم حديث في العمل. والرفض يأتي غالبًا بعبارات مؤجّلة مثل 我们再研究一下 أي سنبحثه مرة أخرى، و考虑考虑 أي سنفكّر، وهي في الغالب رفض مهذّب لا وعد. ويُمدح الصبر والتواضع وحفظ الوجه، ويُعاب الاستعجال وإحراج الطرف الآخر أمام فريقه. ويُفصل بين العلاقة والعقد: العقد مهم، لكنه لا يُغني عن العلاقة التي تُحلّ بها المشكلات لاحقًا.",
+      "terms": [
+        {
+          "hanzi": "研究一下",
+          "pinyin": "yánjiū yíxià",
+          "arabic": "سنبحثه (رفض مهذّب غالبًا)"
+        },
+        {
+          "hanzi": "考虑考虑",
+          "pinyin": "kǎolǜ kǎolǜ",
+          "arabic": "سنفكّر"
+        },
+        {
+          "hanzi": "合作",
+          "pinyin": "hézuò",
+          "arabic": "تعاون"
+        }
+      ],
+      "whenAr": "المفاوضات، العروض التجارية، وطلبات التسهيلات.",
+      "mistakeAr": "تفسير 研究一下 على أنه موافقة، أو الضغط بموعد نهائي في أول لقاء، أو إحراج الطرف الآخر بالسؤال عن سبب الرفض أمام فريقه.",
+      "sourceIds": [
+        "S20",
+        "S22"
+      ]
+    }
+  ]
+}
