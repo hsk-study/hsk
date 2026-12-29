@@ -1,0 +1,669 @@
+[
+ {
+  "id": "p-0013",
+  "title": "انتقاد بوست إعلاني",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0013-t1",
+    "speaker": "A",
+    "hanzi": "感觉这就是典型的割韭菜啊。",
+    "pinyin": "gǎn jué zhè jiù shì diǎn xíng de gē jiǔ cài a",
+    "arabic": "دي حركة استغلال واضحة للناس."
+   },
+   {
+    "id": "p-0013-t2",
+    "speaker": "B",
+    "hanzi": "确实，谁买谁就是大冤种。",
+    "pinyin": "què shí shéi mǎi shéi jiù shì dà yuān zhǒng",
+    "arabic": "فعلاً، اللي هيشتري ده يبقى مضحوك عليه."
+   }
+  ],
+  "noteAr": "割韭菜 يعني 'حصد الكراث' وتستخدم كناية عن استغلال المستهلك، و大冤种 تعني 'المغفل'."
+ },
+ {
+  "id": "p-0014",
+  "title": "الشك في مصداقية بوست",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0014-t1",
+    "speaker": "A",
+    "hanzi": "这帖子看起来水分很大。",
+    "pinyin": "zhè tiě zi kàn qǐ lái shuǐ fèn hěn dà",
+    "arabic": "البوست ده شكله مش حقيقي ومبالغ فيه."
+   },
+   {
+    "id": "p-0014-t2",
+    "speaker": "B",
+    "hanzi": "可不是嘛，完全没实据。",
+    "pinyin": "kě bú shì ma wán quán méi shí jù",
+    "arabic": "أيوة طبعاً، مفيش أي دليل واقعي."
+   }
+  ],
+  "noteAr": "تعبير 水分很大 يعني أن الشيء 'مبالغ فيه' أو 'ليس أصليًا'."
+ },
+ {
+  "id": "p-0027",
+  "title": "مدح الأسلوب الإبداعي",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0027-t1",
+    "speaker": "A",
+    "hanzi": "你这文章写得真有深度，逻辑非常严密。",
+    "pinyin": "nǐ zhè wén zhāng xiě de zhēn yǒu shēn dù luó ji fēi cháng yán mì",
+    "arabic": "مقالتك عميقة ومنطقها دقيق للغاية."
+   },
+   {
+    "id": "p-0027-t2",
+    "speaker": "B",
+    "hanzi": "没想到你评价这么高，看来我没白费心思。",
+    "pinyin": "méi xiǎng dào nǐ píng jià zhè me gāo kàn lái wǒ méi bái fèi xīn sī",
+    "arabic": "لم أتوقع هذا التقييم العالي، يبدو أن جهدي لم يذهب سدى."
+   }
+  ],
+  "noteAr": "تعبير 白费心思 يعني أن الجهد الضائع دون فائدة."
+ },
+ {
+  "id": "p-0028",
+  "title": "مدح الطلاقة في المناظرة",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0028-t1",
+    "speaker": "A",
+    "hanzi": "刚才辩论时，你的反应之敏捷让我大吃一惊。",
+    "pinyin": "gāng cái biàn lùn shí nǐ de fǎn yìng zhī mǐn jié ràng wǒ dà chī yī jīng",
+    "arabic": "سرعة بديهتك أثناء المناظرة فاجأتني حقاً."
+   },
+   {
+    "id": "p-0028-t2",
+    "speaker": "B",
+    "hanzi": "毕竟准备了那么久，总算没掉链子。",
+    "pinyin": "bì jìng zhǔn bèi le nà me jiǔ zǒng suàn méi diào liàn zi",
+    "arabic": "لقد استعدت طويلاً، وأخيراً لم أخذل نفسي."
+   }
+  ],
+  "noteAr": "تعبير 掉链子 تعني الفشل في اللحظة الحرجة."
+ },
+ {
+  "id": "p-0040",
+  "title": "مناقشة خط سير رحلة",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0040-t1",
+    "speaker": "A",
+    "hanzi": "我想深度游一下，这儿有推荐吗？",
+    "pinyin": "wǒ xiǎng shēn dù yóu yī xià ， zhè er yǒu tuī jiàn ma ？",
+    "arabic": "أريد جولة استكشافية متعمقة، هل لديك توصيات هنا؟"
+   },
+   {
+    "id": "p-0040-t2",
+    "speaker": "B",
+    "hanzi": "要不别去打卡景点，去老城区体味风土人情吧。",
+    "pinyin": "yào bù bié qù dǎ kǎ jǐng diǎn ， qù lǎo chéng qū tǐ wèi fēng tǔ rén qíng ba 。",
+    "arabic": "ما رأيك أن تترك المعالم السياحية التقليدية وتذهب للمدينة القديمة لتشعر بثقافة أهلها؟"
+   }
+  ],
+  "noteAr": "'dǎ kǎ' مصطلح دارج يعني زيارة الأماكن الشهيرة فقط لالتقاط الصور."
+ },
+ {
+  "id": "p-0041",
+  "title": "التذمر من الازدحام السياحي",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0041-t1",
+    "speaker": "A",
+    "hanzi": "热门景点人挤人，没意思透了。",
+    "pinyin": "rè mén jǐng diǎn rén jǐ rén ， méi yì si tòu le 。",
+    "arabic": "المعالم السياحية الشهيرة مزدحمة بالبشر، الأمر ممل جداً."
+   },
+   {
+    "id": "p-0041-t2",
+    "speaker": "B",
+    "hanzi": "就是说啊，这种地方哪有清静可言？",
+    "pinyin": "jiù shì shuō a ， zhè zhǒng dì fang nǎ yǒu qīng jìng kě yán ？",
+    "arabic": "بالضبط، فهل هناك مكان للهدوء في مناطق كهذه؟"
+   }
+  ],
+  "noteAr": "'na you... ke yan' تعبير بليغ يعني 'أين يمكن الحديث عن...' (تعبير عن الاستنكار)."
+ },
+ {
+  "id": "p-0053",
+  "title": "طلب إعادة الصياغة",
+  "hskLevel": 5,
+  "category": "campus",
+  "turns": [
+   {
+    "id": "p-0053-t1",
+    "speaker": "A",
+    "hanzi": "这术语晦涩难懂，请问能否通俗化表述？",
+    "pinyin": "zhè shù yǔ huì sè nán dǒng ， qǐng wèn néng fǒu tōng sú huà biǎo shù ？",
+    "arabic": "هذا المصطلح غامض وصعب، هل يمكنك صياغته بأسلوب بسيط؟"
+   },
+   {
+    "id": "p-0053-t2",
+    "speaker": "B",
+    "hanzi": "明白，我换个接地气的说法讲解。",
+    "pinyin": "míng bái ， wǒ huàn gè jiē dì qì de shuō fǎ jiǎng jiě 。",
+    "arabic": "فهمت، سأشرحه بأسلوب قريب من واقع الناس."
+   }
+  ],
+  "noteAr": "'接地气' تعني 'واقعي' أو 'قريب من الناس'، وهي كلمة دارجة جداً في الصين."
+ },
+ {
+  "id": "p-0081",
+  "title": "الاستفسار عن خصوصية الجلسة",
+  "hskLevel": 5,
+  "category": "health",
+  "turns": [
+   {
+    "id": "p-0081-t1",
+    "speaker": "A",
+    "hanzi": "我想咨询一下，你们对个人隐私是如何保护的？",
+    "pinyin": "wǒ xiǎng zī xún yī xià nǐ men duì gè rén yǐn sī shì rú hé bǎo hù de",
+    "arabic": "أود الاستفسار، كيف تحمون خصوصية الأفراد لديكم؟"
+   },
+   {
+    "id": "p-0081-t2",
+    "speaker": "B",
+    "hanzi": "所有记录都会严格保密，这点请放心。",
+    "pinyin": "suǒ yǒu jì lù dōu huì yán gé bǎo mì zhè diǎn qǐng fàng xīn",
+    "arabic": "كل السجلات ستكون سرية للغاية، يرجى الاطمئنان بخصوص ذلك."
+   }
+  ],
+  "noteAr": "كلمة 严格保密 تعني 'سرية تامة' وهي كلمة مهمة عند الحديث عن الخصوصية."
+ },
+ {
+  "id": "p-0082",
+  "title": "طلب استشارة طارئة",
+  "hskLevel": 5,
+  "category": "health",
+  "turns": [
+   {
+    "id": "p-0082-t1",
+    "speaker": "A",
+    "hanzi": "最近情绪波动很大，能安排插个队吗？",
+    "pinyin": "zuì jìn qíng xù bō dòng hěn dà néng ān pái chā gè duì ma",
+    "arabic": "تقلباتي المزاجية كبيرة مؤخراً، هل يمكن تدبير موعد طارئ لي؟"
+   },
+   {
+    "id": "p-0082-t2",
+    "speaker": "B",
+    "hanzi": "理解，我帮您看看是否有候补名额。",
+    "pinyin": "lǐ jiě wǒ bāng nín kàn kan shì yǒu hòu bǔ míng é",
+    "arabic": "أتفهم ذلك، سأرى لك إن كان هناك مقعد بديل متاح."
+   }
+  ],
+  "noteAr": "تعبير 插队 يعني حرفياً 'تجاوز الطابور'، ويستخدم هنا بتهذب لطلب موعد طارئ."
+ },
+ {
+  "id": "p-0096",
+  "title": "الاستعلام عن تفاصيل التسعير المعقدة",
+  "hskLevel": 5,
+  "category": "daily",
+  "turns": [
+   {
+    "id": "p-0096-t1",
+    "speaker": "A",
+    "hanzi": "按小时收费还是按面积呢？",
+    "pinyin": "àn xiǎo shí shōu fèi hái shì àn miàn jī ne",
+    "arabic": "هل المحاسبة بالساعة أم بالمساحة؟"
+   },
+   {
+    "id": "p-0096-t2",
+    "speaker": "B",
+    "hanzi": "首次体验是按面积计费的。",
+    "pinyin": "shǒu cì tǐ yàn shì àn miàn jī jì fèi de",
+    "arabic": "في التجربة الأولى يتم الحساب حسب المساحة."
+   }
+  ],
+  "noteAr": "تعبير '计费' مصطلح مهني يستخدم عند حساب الرسوم."
+ },
+ {
+  "id": "p-0097",
+  "title": "التحقق من هوية العامل",
+  "hskLevel": 5,
+  "category": "daily",
+  "turns": [
+   {
+    "id": "p-0097-t1",
+    "speaker": "A",
+    "hanzi": "我怎么核实员工的身份？",
+    "pinyin": "wǒ zěn me hé shí yuán gōng de shēn fèn",
+    "arabic": "كيف أتحقق من هوية الموظف؟"
+   },
+   {
+    "id": "p-0097-t2",
+    "speaker": "B",
+    "hanzi": "会有专门的工牌和信息推送。",
+    "pinyin": "huì yǒu zhuān mén de gōng pái hé xìn xī tuī sòng",
+    "arabic": "سيكون هناك بطاقة عمل وإشعار بمعلوماته."
+   }
+  ],
+  "noteAr": "'核实' تعني التأكد من صحة معلومة (مصطلح رسمي)."
+ },
+ {
+  "id": "p-0111",
+  "title": "الاستفسار عن الدرجة",
+  "hskLevel": 5,
+  "category": "exam",
+  "turns": [
+   {
+    "id": "p-0111-t1",
+    "speaker": "A",
+    "hanzi": "关于主观题的评分标准，能稍微透露一下吗？",
+    "pinyin": "guān yú zhǔ guān tí de píng fēn biāo zhǔn néng shāo wēi tòu lù yī xià ma",
+    "arabic": "هل يمكنك إعطائي تلميحاً عن معايير تصحيح الأسئلة المقالية؟"
+   },
+   {
+    "id": "p-0111-t2",
+    "speaker": "B",
+    "hanzi": "这属于机密，我无可奉告。",
+    "pinyin": "zhè shǔ yú jī mì wǒ wú kě fèng gào",
+    "arabic": "هذا أمر سري، لا يمكنني الإفصاح عنه."
+   }
+  ],
+  "noteAr": "عبارة 无可奉告 هي عبارة رسمية تستخدم عند رفض الإفصاح عن معلومات."
+ },
+ {
+  "id": "p-0112",
+  "title": "الاعتراض على خطأ في السؤال",
+  "hskLevel": 5,
+  "category": "exam",
+  "turns": [
+   {
+    "id": "p-0112-t1",
+    "speaker": "A",
+    "hanzi": "老师，我看这道题的选项似乎存在逻辑漏洞。",
+    "pinyin": "lǎo shī wǒ kàn zhè dào tí de xuǎn xiàng sì hū cún zài luó ji lòu dòng",
+    "arabic": "يا أستاذ، أرى أن خيارات هذا السؤال تحتوي على ثغرة منطقية."
+   },
+   {
+    "id": "p-0112-t2",
+    "speaker": "B",
+    "hanzi": "你先做别的，回头我向上级反馈核实。",
+    "pinyin": "nǐ xiān zuò bié de huí tóu wǒ xiàng shàng jí fǎn kuì hé shí",
+    "arabic": "حُل الأسئلة الأخرى أولاً، وسأقوم بالتحقق من الأمر مع الإدارة لاحقاً."
+   }
+  ],
+  "noteAr": "كلمة 回头 تعني 'لاحقاً' وتستخدم كثيراً في مواقف العمل والدراسة."
+ },
+ {
+  "id": "p-0127",
+  "title": "الاستفسار عن تكلفة الطباعة الكبيرة",
+  "hskLevel": 5,
+  "category": "campus",
+  "turns": [
+   {
+    "id": "p-0127-t1",
+    "speaker": "A",
+    "hanzi": "打印这一百页有优惠吗？",
+    "pinyin": "dǎ yìn zhè yī bǎi yè yǒu yōu huì ma",
+    "arabic": "هل هناك تخفيض لطباعة مائة ورقة؟"
+   },
+   {
+    "id": "p-0127-t2",
+    "speaker": "B",
+    "hanzi": "量大的话可以算您便宜点。",
+    "pinyin": "liàng dà de huà kě yǐ suàn nín pián yí diǎn",
+    "arabic": "إذا كانت الكمية كبيرة، يمكنني تقليل السعر لك."
+   }
+  ],
+  "noteAr": "كلمة (量) تعني كمية، وهي تستخدم هنا بأسلوب مهني لطيف."
+ },
+ {
+  "id": "p-0128",
+  "title": "طلب إعدادات خاصة",
+  "hskLevel": 5,
+  "category": "campus",
+  "turns": [
+   {
+    "id": "p-0128-t1",
+    "speaker": "A",
+    "hanzi": "麻烦把字体再调大点。",
+    "pinyin": "má fan bǎ zì tǐ zài tiáo dà diǎn",
+    "arabic": "هل يمكن من فضلك تكبير الخط قليلاً؟"
+   },
+   {
+    "id": "p-0128-t2",
+    "speaker": "B",
+    "hanzi": "行，这样看清楚了吧？",
+    "pinyin": "xíng zhè yàng kàn qīng chǔ le ba",
+    "arabic": "حسناً، هل الرؤية أوضح الآن؟"
+   }
+  ],
+  "noteAr": "كلمة (字体) تعني \"نوع الخط أو حجمه\"، و (调大) تعني \"تكبير الإعدادات\"."
+ },
+ {
+  "id": "p-0141",
+  "title": "الكلام عن الجو",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0141-t1",
+    "speaker": "A",
+    "hanzi": "刚从外面进来，觉得特别热。",
+    "pinyin": "gāng cóng wài miàn jìn lái jué de tè bié rè",
+    "arabic": "دخلت للتو من الخارج، وأشعر بحرارة شديدة."
+   },
+   {
+    "id": "p-0141-t2",
+    "speaker": "B",
+    "hanzi": "外面地冻天寒的，进屋确实得缓缓。",
+    "pinyin": "wài miàn dì dòng tiān hán de jìn wū què shí děi huǎn huǎn",
+    "arabic": "الخارج متجمد، بالتأكيد تحتاج للتأقلم قليلاً عند الدخول."
+   }
+  ],
+  "noteAr": "(地冻天寒) تعبير مجازي يصف البرد الشديد في السماء والأرض."
+ },
+ {
+  "id": "p-0142",
+  "title": "الكلام عن الجو",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0142-t1",
+    "speaker": "A",
+    "hanzi": "你这双雪地靴防滑吗？",
+    "pinyin": "nǐ zhè shuāng xuě dì xuē fáng huá ma",
+    "arabic": "هل حذاء الثلج هذا مضاد للانزلاق؟"
+   },
+   {
+    "id": "p-0142-t2",
+    "speaker": "B",
+    "hanzi": "底子很厚，不仅防滑还保暖。",
+    "pinyin": "dǐ zi hěn hòu bù jǐn fáng huá hái bǎo nuǎn",
+    "arabic": "نعلها سميك جداً، ليس فقط مضاداً للانزلاق بل ودافئ أيضاً."
+   }
+  ],
+  "noteAr": "(防滑) هي كلمة تقنية تستخدم كثيراً في وصف أحذية الشتاء."
+ },
+ {
+  "id": "p-0158",
+  "title": "ترشيح قائمة أغاني",
+  "hskLevel": 5,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0158-t1",
+    "speaker": "A",
+    "hanzi": "最近歌荒，有没有什么私藏歌单推荐？",
+    "pinyin": "zuì jìn gē huāng yǒu méi yǒu shén me sī cáng gē dān tuī jiàn",
+    "arabic": "أعاني من نقص الأغاني مؤخراً، هل لديك قائمة أغاني مميزة ترشحها لي؟"
+   },
+   {
+    "id": "p-0158-t2",
+    "speaker": "B",
+    "hanzi": "我正好整理了一些小众曲目，待会发你。",
+    "pinyin": "wǒ zhèng hǎo zhěng lǐ le yī xiē xiǎo zhòng qǔ mù dài huì fā nǐ",
+    "arabic": "لقد رتبت للتو بعض الأغاني غير المعروفة، سأرسلها لك بعد قليل."
+   }
+  ],
+  "noteAr": "'歌荒' تعبير عصري يعني عدم وجود أغاني جديدة للاستماع إليها."
+ },
+ {
+  "id": "p-0172",
+  "title": "تقييم الإمكانيات",
+  "hskLevel": 5,
+  "category": "work",
+  "turns": [
+   {
+    "id": "p-0172-t1",
+    "speaker": "A",
+    "hanzi": "你觉得你的核心竞争力是什么？",
+    "pinyin": "nǐ jué de nǐ de hé xīn jìng zhēng lì shì shén me",
+    "arabic": "ما هي ميزتك التنافسية الأساسية برأيك؟"
+   },
+   {
+    "id": "p-0172-t2",
+    "speaker": "B",
+    "hanzi": "我抗压能力强，执行力也很好。",
+    "pinyin": "wǒ kàng yā néng lì qiáng zhí xíng lì yě hěn hǎo",
+    "arabic": "أنا أتمتع بقدرة قوية على تحمل الضغط، ولدي كفاءة عالية في التنفيذ."
+   }
+  ],
+  "noteAr": "تعبيرات مثل '核心竞争力' و '执行力' كلمات قوية للمقابلات عالية المستوى."
+ },
+ {
+  "id": "p-0173",
+  "title": "مناقشة التوقعات",
+  "hskLevel": 5,
+  "category": "work",
+  "turns": [
+   {
+    "id": "p-0173-t1",
+    "speaker": "A",
+    "hanzi": "你对自己未来职业有何规划？",
+    "pinyin": "nǐ duì zì jǐ wèi lái zhí yè yǒu hé guī huà",
+    "arabic": "ما هي خططك لمستقبلك المهني؟"
+   },
+   {
+    "id": "p-0173-t2",
+    "speaker": "B",
+    "hanzi": "我想深耕行业，成为骨干人才。",
+    "pinyin": "wǒ xiǎng shēn gēng háng yè chéng wéi gǔ gàn rén cái",
+    "arabic": "أطمح لتعميق خبرتي في هذا القطاع، لأصبح عنصراً أساسياً فيه."
+   }
+  ],
+  "noteAr": "كلمة '深耕' تعني حرفياً 'الزراعة العميقة' وتستخدم مجازاً للتعمق في مجال معين."
+ },
+ {
+  "id": "p-0189",
+  "title": "الشكوى من العمل الإضافي",
+  "hskLevel": 5,
+  "category": "work",
+  "turns": [
+   {
+    "id": "p-0189-t1",
+    "speaker": "A",
+    "hanzi": "你看上去心不在焉的，周末是不是加班了？",
+    "pinyin": "nǐ kàn shàng qù xīn bù zài yān de zhōu mò shì bú shì jiā bān le",
+    "arabic": "تبدو شارداً، هل اضطررت للعمل الإضافي في العطلة؟"
+   },
+   {
+    "id": "p-0189-t2",
+    "speaker": "B",
+    "hanzi": "别提了，临时加了任务，搞得我头昏脑涨的。",
+    "pinyin": "bié tí le lín shí jiā le rèn wu gǎo de wǒ tóu hūn nǎo zhàng de",
+    "arabic": "لا تذكرني، تم تكليفي بمهام طارئة، وأنا منهك تماماً."
+   }
+  ],
+  "noteAr": "استخدام '别提了' (لا داعي للحديث) لتعبر عن الانزعاج."
+ },
+ {
+  "id": "p-0190",
+  "title": "تحسين كفاءة العمل",
+  "hskLevel": 5,
+  "category": "work",
+  "turns": [
+   {
+    "id": "p-0190-t1",
+    "speaker": "A",
+    "hanzi": "周一刚开始，希望能保持上周的高效率。",
+    "pinyin": "zhōu yī gāng kāi shǐ xī wàng néng bǎo chí shàng zhōu de gāo xiào lǜ",
+    "arabic": "بداية الاثنين، أتمنى أن نحافظ على كفاءة الأسبوع الماضي."
+   },
+   {
+    "id": "p-0190-t2",
+    "speaker": "B",
+    "hanzi": "我会尽力，不过周末确实没怎么休息好。",
+    "pinyin": "wǒ huì jìn lì bú guò zhōu mò què shí méi zěn me xiū xi hǎo",
+    "arabic": "سأبذل قصارى جهدي، لكن الحقيقة أنني لم أرتح جيداً."
+   }
+  ],
+  "noteAr": "كلمة '确实' تعني (بالفعل/في الواقع) للتوكيد."
+ },
+ {
+  "id": "p-0029",
+  "title": "المدح على التطور الأكاديمي",
+  "hskLevel": 6,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0029-t1",
+    "speaker": "A",
+    "hanzi": "你的中文水平已达到了出神入化的境界。",
+    "pinyin": "nǐ de zhōng wén shuǐ píng yǐ dá dào le chū shén rù huà de jìng jiè",
+    "arabic": "مستواك في الصينية وصل لمرحلة الإتقان المذهل."
+   },
+   {
+    "id": "p-0029-t2",
+    "speaker": "B",
+    "hanzi": "言重了，博大精深的中文我只领略到皮毛。",
+    "pinyin": "yán zhòng le bó dà jīng shēn de zhōng wén wǒ zhī lǐng lüè dào pí máo",
+    "arabic": "تبالغ، الصينية لغة واسعة ولم أتعلم منها إلا القليل."
+   }
+  ],
+  "noteAr": "استخدام لغة مجازية مثل 出神入化 يظهر مستوى لغوي عالٍ جداً."
+ },
+ {
+  "id": "p-0042",
+  "title": "اكتشاف جوهرة خفية",
+  "hskLevel": 6,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0042-t1",
+    "speaker": "A",
+    "hanzi": "你带我来的这个小众公园，真是别有洞天。",
+    "pinyin": "nǐ dài wǒ lái de zhè ge xiǎo zhòng gōng yuán ， zhēn shì bié yǒu dòng tiān 。",
+    "arabic": "هذه الحديقة غير المعروفة التي أحضرتني إليها لها سحر خاص لم أتوقعه."
+   },
+   {
+    "id": "p-0042-t2",
+    "speaker": "B",
+    "hanzi": "这里很少有游客涉足，算是难得的一片净土。",
+    "pinyin": "zhè lǐ hěn shǎo yǒu yóu kè shè zú ， suàn shì nán dé de yī piàn jìng tǔ 。",
+    "arabic": "نادراً ما يأتي السياح إلى هنا، لذا فهي أرض نقية نادرة فعلاً."
+   }
+  ],
+  "noteAr": "'bie you dong tian' تعبير يعني أن المكان مفاجأة جميلة ومختلفة عما يحيط به."
+ },
+ {
+  "id": "p-0083",
+  "title": "التأكد من التخصص المطلوب",
+  "hskLevel": 6,
+  "category": "health",
+  "turns": [
+   {
+    "id": "p-0083-t1",
+    "speaker": "A",
+    "hanzi": "我有严重的社交焦虑，需要匹配更资深的顾问吗？",
+    "pinyin": "wǒ yǒu yán zhòng de shè jiāo jiāo lǜ xū yào pǐ pèi gèng zī shēn de gù wèn ma",
+    "arabic": "أعاني من قلق اجتماعي حاد، هل أحتاج لمطابقتي مع مستشار أكثر خبرة؟"
+   },
+   {
+    "id": "p-0083-t2",
+    "speaker": "B",
+    "hanzi": "我们会根据您的情况，为您推荐最合适的专家。",
+    "pinyin": "wǒ men huì gēn jù nín de qíng kuàng wèi nín tuī jiàn zuì hé shì de zhuān jiā",
+    "arabic": "سنقوم بناءً على حالتك بترشيح الخبير الأكثر ملاءمة لك."
+   }
+  ],
+  "noteAr": "كلمة 资深 تعني 'ذو خبرة طويلة' أو 'مخضرم'، وتستخدم للمحترفين مثل الأطباء أو الموظفين."
+ },
+ {
+  "id": "p-0098",
+  "title": "تقييم الخدمة بعد الانتهاء",
+  "hskLevel": 6,
+  "category": "daily",
+  "turns": [
+   {
+    "id": "p-0098-t1",
+    "speaker": "A",
+    "hanzi": "这次服务确实物超所值。",
+    "pinyin": "zhè cì fú wù què shí wù chāo suǒ zhí",
+    "arabic": "هذه الخدمة كانت بالفعل تستحق أكثر مما دفعته."
+   },
+   {
+    "id": "p-0098-t2",
+    "speaker": "B",
+    "hanzi": "您满意就好，期待下次合作。",
+    "pinyin": "nín mǎn yì jiù hǎo qī dài xià cì hé zuò",
+    "arabic": "يسعدني رضاك، أتطلع لعمل قادم."
+   }
+  ],
+  "noteAr": "تعبير '物超所值' يستخدم للمدح عندما تفوق الجودة السعر."
+ },
+ {
+  "id": "p-0113",
+  "title": "طلب إذن خاص",
+  "hskLevel": 6,
+  "category": "exam",
+  "turns": [
+   {
+    "id": "p-0113-t1",
+    "speaker": "A",
+    "hanzi": "老师，我突发严重胃痛，能否申请延迟交卷？",
+    "pinyin": "lǎo shī wǒ tū fā yán zhòng wèi tòng néng fǒu shēn qǐng yán chí jiāo juàn",
+    "arabic": "يا أستاذ، أشعر بألم مفاجئ وشديد في المعدة، هل يمكنني طلب تمديد وقت التسليم؟"
+   },
+   {
+    "id": "p-0113-t2",
+    "speaker": "B",
+    "hanzi": "快去医务室吧，你的身体更要紧。",
+    "pinyin": "kuài qù yī wù shì ba nǐ de shēn tǐ gèng yào jǐn",
+    "arabic": "اذهب للعيادة فوراً، صحتك أهم."
+   }
+  ],
+  "noteAr": "استخدام 要紧 يعني 'مهم' أو 'ضروري' في سياق الحالة الصحية."
+ },
+ {
+  "id": "p-0143",
+  "title": "الكلام عن الجو",
+  "hskLevel": 6,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0143-t1",
+    "speaker": "A",
+    "hanzi": "这次寒潮来势汹汹啊。",
+    "pinyin": "zhè cì hán cháo lái shì xiōng xiōng a",
+    "arabic": "هذه الموجة الباردة قادمة بقوة شديدة."
+   },
+   {
+    "id": "p-0143-t2",
+    "speaker": "B",
+    "hanzi": "可不是，说是近十年最冷的。",
+    "pinyin": "kě bú shì shuō shì jìn shí nián zuì lěng de",
+    "arabic": "بالفعل، يقولون إنها الأبرد منذ عشر سنوات."
+   }
+  ],
+  "noteAr": "(来势汹汹) تعبير متقدم يعني 'قادم بتهديد أو قوة كبيرة'."
+ },
+ {
+  "id": "p-0159",
+  "title": "مناقشة أداء موسيقي",
+  "hskLevel": 6,
+  "category": "social",
+  "turns": [
+   {
+    "id": "p-0159-t1",
+    "speaker": "A",
+    "hanzi": "昨晚那场交响乐表演可谓是余音绕梁。",
+    "pinyin": "zuó wǎn nà chǎng jiāo xiǎng yuè biǎo yǎn kě wèi shì yú yīn rào liáng",
+    "arabic": "أداء السمفونية الليلة الماضية كان مذهلاً ولا يزال تأثيره يتردد في أذني."
+   },
+   {
+    "id": "p-0159-t2",
+    "speaker": "B",
+    "hanzi": "确实，尤其是大提琴的部分，简直令人陶醉。",
+    "pinyin": "què shí yóu qí shì dà tí qín de bù fèn jiǎn zhí lìng rén táo zuì",
+    "arabic": "بالفعل، خاصة جزء التشيلو، كان مبهراً حقاً."
+   }
+  ],
+  "noteAr": "'余音绕梁' هو تعبير بلاغي (Chengyu) يعني أن جمال الموسيقى لا يزال يتردد."
+ }
+]
