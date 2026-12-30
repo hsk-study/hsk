@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>معاينة الدخول — HSK</title>
+<style>
+  :root { --paper:#faf7f2; --ink:#191210; --line:rgba(0,0,0,.12); --accent:#9d2c26; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif; line-height:1.8; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 18px 16px 60px; }
+  h1 { font-size: 19px; margin: 6px 0 2px; }
+  .sub { margin: 0 0 18px; font-size: 13px; opacity:.65; }
+  .sec { margin: 0 0 18px; }
+  .sec-title { font-size: 13px; font-weight:700; opacity:.6; margin: 0 0 8px; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px; }
+  .kv { display:flex; justify-content:space-between; gap:12px; font-size:13px; padding:3px 0; border-bottom:1px dashed rgba(0,0,0,.08); }
+  .kv:last-child { border-bottom:0; }
+  .kv b { font-weight:600; }
+  .mono { font-family: ui-monospace, Menlo, monospace; direction:ltr; font-size:12px; word-break:break-all; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  button.act { font:inherit; font-size:13px; font-weight:600; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.act:active { transform: translateY(1px); }
+  pre { margin:10px 0 0; background:#f4efe8; border-radius:10px; padding:10px; font-size:12px; max-height:220px; overflow:auto; direction:ltr; text-align:left; white-space:pre-wrap; }
+  .note { font-size:12px; opacity:.6; margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>معاينة تسجيل الدخول</h1>
+  <p class="sub">صفحة اختبار منفصلة عن التطبيق. مش مربوطة بـ index.html ومش بتغيّر حاجة فيه.</p>
+
+  <div class="sec">
+    <p class="sec-title">الكارت اللي هيتحط في التطبيق</p>
+    <div id="slot"></div>
+  </div>
+
+  <div class="sec">
+    <p class="sec-title">حالة الدخول</p>
+    <div class="panel" id="status"></div>
+  </div>
+
+  <div class="sec">
+    <p class="sec-title">البيانات المحلية على الجهاز</p>
+    <div class="panel" id="local"></div>
+    <div class="row">
+      <button class="act" id="seed">حطّ بيانات تجريبية</button>
+      <button class="act" id="sync">زامن دلوقتي</button>
+      <button class="act" id="merge">اختبر الدمج</button>
+      <button class="act" id="wipe">امسح بيانات الاختبار</button>
+    </div>
+    <pre id="log"></pre>
+  </div>
+</div>
+
+<script src="./hsk-auth.js"></script>
+<script>
+(function () {
+  var logEl = document.getElementById('log');
+  function log(msg, obj) {
+    var line = '[' + new Date().toLocaleTimeString('ar-EG') + '] ' + msg + (obj !== undefined ? ' ' + JSON.stringify(obj) : '');
+    logEl.textContent = line + '\n' + logEl.textContent;
+  }
+
+  var KEYS = ['hsk-points-v1', 'hsk-srs-v2', 'hsk-session-v1', 'hsk-met-v1', 'hsk-progress-v1'];
+
+  function read(k) { try { var r = localStorage.getItem(k); return r ? JSON.parse(r) : null; } catch (e) { return null; } }
+  function size(v) { try { return JSON.stringify(v).length + ' حرف'; } catch (e) { return '—'; } }
+
+  function paintStatus() {
+    var st = window.HSKAuth.status();
+    var box = document.getElementById('status');
+    box.innerHTML = '';
+    [['داخل؟', st.signedIn ? 'أيوه' : 'لأ (ضيف)'],
+     ['الإيميل', st.email || '—'],
+     ['UID', st.uid || '—'],
+     ['آخر مزامنة', st.lastSyncAt ? new Date(st.lastSyncAt).toLocaleTimeString('ar-EG') : '—'],
+     ['فيسبوك متفعّل؟', window.HSKAuth.facebookConfigured() ? 'أيوه' : 'لأ']
+    ].forEach(function (row) {
+      var d = document.createElement('div');
+      d.className = 'kv';
+      var k = document.createElement('span'); k.textContent = row[0];
+      var v = document.createElement('b'); v.textContent = row[1]; v.className = row[0] === 'UID' ? 'mono' : '';
+      d.appendChild(k); d.appendChild(v);
+      box.appendChild(d);
+    });
+  }
+
+  function paintLocal() {
+    var box = document.getElementById('local');
+    box.innerHTML = '';
+    KEYS.forEach(function (k) {
+      var v = read(k);
+      var d = document.createElement('div');
+      d.className = 'kv';
+      var a = document.createElement('span'); a.className = 'mono'; a.textContent = k;
+      var b = document.createElement('b'); b.textContent = v ? size(v) : 'فاضي';
+      d.appendChild(a); d.appendChild(b);
+      box.appendChild(d);
+    });
+  }
+
+  window.HSKAuth.mount('#slot', { showFacebook: true });
+  window.HSKAuth.onChange(function () { paintStatus(); paintLocal(); });
+  paintStatus(); paintLocal();
+
+  document.getElementById('seed').addEventListener('click', function () {
+    localStorage.setItem('hsk-points-v1', JSON.stringify({ total: 120, log: [{ t: 1, xp: 10 }], days: { '2026-12-29': 3 }, counts: { words: 4 }, claims: {}, nick: 'يوسف' }));
+    localStorage.setItem('hsk-srs-v2', JSON.stringify({ items: { 'a:1': { id: 'a:1', stability: 2, difficulty: 5, due: 1767000000000, reps: 2, lapses: 0, last: 1766900000000 } }, log: [] }));
+    localStorage.setItem('hsk-session-v1', JSON.stringify({ done: { 'session-1': true } }));
+    localStorage.setItem('hsk-met-v1', JSON.stringify({ firstDay: 1766900000000 }));
+    log('اتحطّت بيانات تجريبية محلية');
+    paintLocal();
+  });
+
+  document.getElementById('sync').addEventListener('click', function () {
+    window.HSKAuth.syncNow().then(function (r) { log('نتيجة المزامنة', r); paintStatus(); paintLocal(); });
+  });
+
+  document.getElementById('merge').addEventListener('click', function () {
+    var local = {
+      points: { total: 50, log: [{ t: 1 }], days: { '2026-12-28': 2 }, counts: {}, claims: {}, nick: 'أنا' },
+      srs: { items: { 'a:1': { id: 'a:1', due: 100, last: 100, reps: 1 } }, log: [] },
+      session: { done: { s1: true } },
+      met: { a: 5 }
+    };
+    var remote = {
+      points: { total: 90, log: [{ t: 1 }, { t: 2 }], days: { '2026-12-27': 1 }, counts: { words: 3 }, claims: {}, nick: 'التاني' },
+      srs: { items: { 'a:1': { id: 'a:1', due: 200, last: 200, reps: 3 }, 'b:2': { id: 'b:2', due: 50, last: 50, reps: 1 } }, log: [] },
+      session: { done: { s2: true } },
+      met: { a: 9, b: 1 }
+    };
+    log('دمج', window.HSKAuth.mergeState(local, remote));
+  });
+
+  document.getElementById('wipe').addEventListener('click', function () {
+    KEYS.forEach(function (k) { localStorage.removeItem(k); });
+    log('اتمسحت بيانات الاختبار من الجهاز');
+    paintLocal();
+  });
+})();
+</script>
+</body>
+</html>
