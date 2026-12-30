@@ -6,7 +6,7 @@
 <title>خطتك لـ HSK في ٤ شهور</title>
 <meta name="description" content="أربعة مستويات في أربعة شهور، ساعة كل يوم." />
 <link rel="manifest" href="./manifest.webmanifest" />
-<meta name="theme-color" id="theme-color" content="#9d2c26" />
+<meta name="theme-color" id="theme-color" content="#F3EBDC" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="HSK" />
@@ -20,13 +20,13 @@
     // theme colour follows the saved theme, before first paint
     try {
         var s = JSON.parse(localStorage.getItem('hsk-settings-v1') || '{}');
-        var map = { paper: '#9d2c26', ink: '#191210', jade: '#2f6b4f', porcelain: '#2b4d86' };
+        var map = { paper: '#F3EBDC', ink: '#16120F', jade: '#E6EFEA', porcelain: '#9A2F22' };
         var c = map[s.theme];
         if (c) document.getElementById('theme-color').setAttribute('content', c);
         if (s.theme) document.documentElement.setAttribute('data-theme', s.theme);
         if (s.lang) { document.documentElement.setAttribute('lang', s.lang === 'zh' ? 'zh-Hans' : s.lang); document.documentElement.setAttribute('dir', s.lang === 'ar' ? 'rtl' : 'ltr'); }
     } catch (e) {}
 </script>
-<script src="./app-v131.js" defer></script>
+<script src="./app-v132.js" defer></script>
 </body>
 </html>
