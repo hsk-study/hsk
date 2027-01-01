@@ -1,0 +1,2491 @@
+{
+ "type": "complete_dialogue",
+ "grading": "open",
+ "book": "新HSK教程 2",
+ "page_offset": 16,
+ "extraction": "transcribed from page images",
+ "pages_done": 9,
+ "pages_total": 17,
+ "exercises": [
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 1,
+    "page": 5,
+    "page_offset": 16,
+    "pdf_page": 21
+   },
+   "grammar": "是……的",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你是坐车来学校的吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "不是，我坐地铁来的。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你今天是几点到学校的？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "我八点到的。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "________？"
+      },
+      {
+       "speaker": "B",
+       "text": "我是在书店看见安妮的。"
+      }
+     ],
+     "suggested": [
+      "你在哪儿看见安妮的？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 1,
+    "page": 12,
+    "page_offset": 16,
+    "pdf_page": 28
+   },
+   "grammar": "还是……吧",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天你怎么去公司？"
+      },
+      {
+       "speaker": "B",
+       "text": "打车太贵了，________。"
+      }
+     ],
+     "suggested": [
+      "我们还是坐地铁去吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "不好意思，我今天太忙了，你________。"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，我们去找天中帮忙。"
+      }
+     ],
+     "suggested": [
+      "还是找天中帮忙吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "明天有雨，我们________。"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，那就今天去。"
+      }
+     ],
+     "suggested": [
+      "还是今天去吧。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 2,
+    "page": 14,
+    "page_offset": 16,
+    "pdf_page": 30
+   },
+   "grammar": "用“多”表达概数",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你这件衣服多少钱？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "二百多块钱。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "家里还有苹果吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "还有________。"
+      }
+     ],
+     "suggested": [
+      "十多个。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你家的小狗几岁了？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "三岁多了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 3,
+    "page": 16,
+    "page_offset": 16,
+    "pdf_page": 32
+   },
+   "grammar": "是……的（二）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这是谁________的苹果？"
+      },
+      {
+       "speaker": "B",
+       "text": "我买的，很好吃。"
+      }
+     ],
+     "suggested": [
+      "这是谁买的苹果？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "我觉得________很好看。"
+      },
+      {
+       "speaker": "B",
+       "text": "你穿也好看，想不想买一件？"
+      }
+     ],
+     "suggested": [
+      "我觉得这件红色的衣服很好看。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "________？"
+      },
+      {
+       "speaker": "B",
+       "text": "很好吃，我很喜欢你做的菜。"
+      }
+     ],
+     "suggested": [
+      "你觉得我做的菜怎么样？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 4,
+    "page": 31,
+    "page_offset": 16,
+    "pdf_page": 47
+   },
+   "grammar": "动态助词“过”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天晚上我想看个电影。"
+      },
+      {
+       "speaker": "B",
+       "text": "这个电影不错，________，你也看看吧。"
+      }
+     ],
+     "suggested": [
+      "我看过"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这家超市的苹果好吃吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "________，我也不知道。"
+      }
+     ],
+     "suggested": [
+      "我没在这儿买过"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "________北京没有？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "你去过",
+      "我没去过"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 6,
+    "page": 50,
+    "page_offset": 16,
+    "pdf_page": 66
+   },
+   "grammar": "固定短语“什么的”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你爱吃什么？"
+      },
+      {
+       "speaker": "B",
+       "text": "________，我都爱吃。"
+      }
+     ],
+     "suggested": [
+      "面条、饺子什么的"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "那间教室里有些什么？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "桌子、椅子、电脑什么的。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "休息的时候，你喜欢做些什么？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "看看书、听听音乐什么的。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 6,
+    "page": 52,
+    "page_offset": 16,
+    "pdf_page": 68
+   },
+   "grammar": "结构助词“地”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你姐姐去哪儿了？"
+      },
+      {
+       "speaker": "B",
+       "text": "她生病了，________回房间休息了。（早）"
+      }
+     ],
+     "suggested": [
+      "早早地"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你回家________睡一觉，明天也别来上班了。（好）"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，您也别太累了。"
+      }
+     ],
+     "suggested": [
+      "好好地"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小明喜欢你送的礼物吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "喜欢，他拿到礼物________说：“这个礼物太好了！”（高兴）"
+      }
+     ],
+     "suggested": [
+      "高兴地"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 7,
+    "page": 60,
+    "page_offset": 16,
+    "pdf_page": 76
+   },
+   "grammar": "状态补语",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你听，她唱得怎么样？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "她唱得很好。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "妹妹喜欢吃这个菜吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "不太喜欢，她________。"
+      }
+     ],
+     "suggested": [
+      "她吃得不多。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你昨天晚上________？（睡）"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "睡得怎么样",
+      "我睡得很好。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 8,
+    "page": 70,
+    "page_offset": 16,
+    "pdf_page": 86
+   },
+   "grammar": "转折复句“虽然……，但是……”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这儿有到学校的公交车吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "虽然有，但是________。"
+      }
+     ],
+     "suggested": [
+      "离学校有点儿远"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你喜欢打篮球吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "________，但是打得不太好。"
+      }
+     ],
+     "suggested": [
+      "我喜欢"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你觉得这条白色的裤子怎么样？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "我觉得很好看。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 3,
+    "page": 21,
+    "page_offset": 16,
+    "pdf_page": 37
+   },
+   "grammar": "结果补语",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小明，你________衣服没有？"
+      },
+      {
+       "speaker": "B",
+       "text": "我穿好了。"
+      }
+     ],
+     "suggested": [
+      "小明，你穿衣服没有？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "老师，我写完了。"
+      },
+      {
+       "speaker": "B",
+       "text": "很好，这几个字都________了。（对）"
+      }
+     ],
+     "suggested": [
+      "很好，这几个字都写对了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这本书你________？"
+      },
+      {
+       "speaker": "B",
+       "text": "没看懂，我有很多问题。"
+      }
+     ],
+     "suggested": [
+      "这本书你看懂了吗？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 3,
+    "page": 23,
+    "page_offset": 16,
+    "pdf_page": 39
+   },
+   "grammar": "动词重叠（1）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "家月，学校里有没有超市？"
+      },
+      {
+       "speaker": "B",
+       "text": "我也不知道，你去________老师吧。"
+      }
+     ],
+     "suggested": [
+      "我也不知道，你去问问老师吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "那个人是谁？"
+      },
+      {
+       "speaker": "B",
+       "text": "你不认识？那我给你________。"
+      }
+     ],
+     "suggested": [
+      "你不认识？那我给你介绍介绍。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "他的歌真好听！"
+      },
+      {
+       "speaker": "B",
+       "text": "是吗？让我________。"
+      }
+     ],
+     "suggested": [
+      "是吗？让我听听。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 3,
+    "page": 25,
+    "page_offset": 16,
+    "pdf_page": 41
+   },
+   "grammar": "动词重叠（2）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "昨天你在家吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "我有点儿事，________了一下。"
+      }
+     ],
+     "suggested": [
+      "我有点儿事，出去了一下。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你的手机是不是在桌子上？"
+      },
+      {
+       "speaker": "B",
+       "text": "我在桌子上________，但没有。"
+      }
+     ],
+     "suggested": [
+      "我在桌子上找了找，但没有。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "昨天下午你做什么了？"
+      },
+      {
+       "speaker": "B",
+       "text": "我在房间________书，________字。"
+      }
+     ],
+     "suggested": [
+      "我在房间看了看书，写了写字。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 4,
+    "page": 33,
+    "page_offset": 16,
+    "pdf_page": 49
+   },
+   "grammar": "因为……所以……",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你今天回来这么早啊！"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "因为今天公司没什么事，所以我回来得早。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你为什么想去西安旅游？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "因为我在网上看了西安的介绍，所以想去看看。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "天气这么好，你为什么不去外边玩玩？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "因为下午还有课，所以我不能出去。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 4,
+    "page": 34,
+    "page_offset": 16,
+    "pdf_page": 50
+   },
+   "grammar": "“的”字短语",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你看见我的书了吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "桌子上那本是________吗？"
+      }
+     ],
+     "suggested": [
+      "桌子上那本是你的吗？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小明，来吃个苹果吧。你吃哪个？"
+      },
+      {
+       "speaker": "B",
+       "text": "我要这个________。"
+      }
+     ],
+     "suggested": [
+      "我要这个红的。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天的饭菜是爸爸做的，好吃吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "好吃，但我更喜欢吃妈妈________。"
+      }
+     ],
+     "suggested": [
+      "好吃，但我更喜欢吃妈妈做的。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 5,
+    "page": 39,
+    "page_offset": 16,
+    "pdf_page": 55
+   },
+   "grammar": "简单趋向补语（1）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这就是我家，________看看吧。"
+      },
+      {
+       "speaker": "B",
+       "text": "你家真漂亮！"
+      }
+     ],
+     "suggested": [
+      "这就是我家，进来看看吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这些人都是你________的吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "对，他们都是我的朋友，你有事可以让他们帮忙。"
+      }
+     ],
+     "suggested": [
+      "这些人都是你请来的吗？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "喂！刘小雪，你什么时候________？我们都在下面等你呢。"
+      },
+      {
+       "speaker": "B",
+       "text": "不好意思，我现在就________。"
+      }
+     ],
+     "suggested": [
+      "喂！刘小雪，你什么时候下来？我们都在下面等你呢。",
+      "不好意思，我现在就下去。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 5,
+    "page": 41,
+    "page_offset": 16,
+    "pdf_page": 57
+   },
+   "grammar": "简单趋向补语（2）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小李没来吃饭吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "他吃完了，已经________公司________了。（回）"
+      }
+     ],
+     "suggested": [
+      "他吃完了，已经回公司去了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这么多水果是谁________的？（送）"
+      },
+      {
+       "speaker": "B",
+       "text": "家月和李文。你现在想吃吗？我去洗一洗。"
+      }
+     ],
+     "suggested": [
+      "这么多水果是谁送来的？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你看见天中了吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "我看见他________书店了。（走）"
+      }
+     ],
+     "suggested": [
+      "我看见他走进书店了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 5,
+    "page": 43,
+    "page_offset": 16,
+    "pdf_page": 59
+   },
+   "grammar": "固定格式“都……了”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "________，我们快走吧。"
+      },
+      {
+       "speaker": "B",
+       "text": "没事，9点前到就不晚。"
+      }
+     ],
+     "suggested": [
+      "都八点半了，我们快走吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你这么晚回来，我们________。"
+      },
+      {
+       "speaker": "B",
+       "text": "没关系，我在公司吃饭了。"
+      }
+     ],
+     "suggested": [
+      "你这么晚回来，我们都吃完了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你的病________，为什么还不去上班？"
+      },
+      {
+       "speaker": "B",
+       "text": "我想再休息休息。"
+      }
+     ],
+     "suggested": [
+      "你的病都好了一个星期了，为什么还不去上班？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 6,
+    "page": 48,
+    "page_offset": 16,
+    "pdf_page": 64
+   },
+   "grammar": "形容词重叠",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天买的苹果________。"
+      },
+      {
+       "speaker": "B",
+       "text": "我吃了一个，也很好吃。"
+      }
+     ],
+     "suggested": [
+      "今天买的苹果大大的。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这几天你在家________休息，别出去了。"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，我也觉得太累了。"
+      }
+     ],
+     "suggested": [
+      "这几天你在家好好地休息，别出去了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 7,
+    "page": 58,
+    "page_offset": 16,
+    "pdf_page": 74
+   },
+   "grammar": "紧缩复句“一……就……”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你今天早点儿回来。"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，我________就回来。"
+      }
+     ],
+     "suggested": [
+      "好的，我一下班就回来。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "我一下飞机，________。"
+      },
+      {
+       "speaker": "B",
+       "text": "因为我给她打电话了，让她去接你。"
+      }
+     ],
+     "suggested": [
+      "我一下飞机，就看见她来接我了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你看，小猫________就过来了。"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊，因为它爱吃鱼。"
+      }
+     ],
+     "suggested": [
+      "你看，小猫一看见鱼就过来了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 7,
+    "page": 61,
+    "page_offset": 16,
+    "pdf_page": 77
+   },
+   "grammar": "状态补语（2）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "安妮唱歌唱得好听吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "她唱歌唱得很好听。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你足球踢得________？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "怎么样",
+      "我踢得还可以。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "家月中文说得________？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "怎么样",
+      "她说得很好。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 8,
+    "page": 68,
+    "page_offset": 16,
+    "pdf_page": 84
+   },
+   "grammar": "比较句（2）“比”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你想不想喝红茶？我家的红茶很好喝。"
+      },
+      {
+       "speaker": "B",
+       "text": "我喜欢绿茶，________。"
+      }
+     ],
+     "suggested": [
+      "我喜欢绿茶，我觉得绿茶比红茶更好喝。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天晚上真冷啊！"
+      },
+      {
+       "speaker": "B",
+       "text": "________，你明天早上起床后多穿点儿。"
+      }
+     ],
+     "suggested": [
+      "是啊，今天比昨天更冷，你明天早上起床后多穿点儿。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "妈妈，您的床________。"
+      },
+      {
+       "speaker": "B",
+       "text": "你觉得我的床更舒服，那你就在这儿睡吧。"
+      }
+     ],
+     "suggested": [
+      "妈妈，您的床比我的床更舒服。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 9,
+    "page": "75",
+    "page_offset": 16,
+    "pdf_page": "91-92",
+    "page_range": "75-76"
+   },
+   "grammar": "比较句（3）“没有”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "我女儿今年六岁多了，你儿子几岁了？"
+      },
+      {
+       "speaker": "B",
+       "text": "四岁多，没有________。"
+      }
+     ],
+     "suggested": [
+      "四岁多，没有你女儿那么大。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这件黑色的衣服好看吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "好看，但________，还是买那件白色的吧。"
+      }
+     ],
+     "suggested": [
+      "好看，但没有那件白色的好看，还是买那件白色的吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天________昨天那么________吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "没有，我觉得昨天更热。"
+      }
+     ],
+     "suggested": [
+      "没有",
+      "热"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 9,
+    "page": 77,
+    "page_offset": 16,
+    "pdf_page": 93
+   },
+   "grammar": "动词“离”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你每天都开车去上班吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊，公司________。"
+      }
+     ],
+     "suggested": [
+      "是啊，公司离我家很远。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "我们酒店________。"
+      },
+      {
+       "speaker": "B",
+       "text": "太好了，我很想去商场看看。"
+      }
+     ],
+     "suggested": [
+      "我们酒店离商场很近。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "现在________还有一个小时。"
+      },
+      {
+       "speaker": "B",
+       "text": "那想想下班后我们去哪儿吃饭吧。"
+      }
+     ],
+     "suggested": [
+      "现在离下班还有一个小时。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 9,
+    "page": 79,
+    "page_offset": 16,
+    "pdf_page": 95
+   },
+   "grammar": "时量补语（1）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "儿子今天出去打了________。（一下午）"
+      },
+      {
+       "speaker": "B",
+       "text": "这是他的爱好，一有时间就去打球。"
+      }
+     ],
+     "suggested": [
+      "儿子今天出去打了一下午。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你________，我去给你拿杯水来。（一会儿）"
+      },
+      {
+       "speaker": "B",
+       "text": "你别忙了，我说完话就回去了。"
+      }
+     ],
+     "suggested": [
+      "你等一会儿，我去给你拿杯水来。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你的小猫找到了吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "没有，我都找________。（一天）"
+      }
+     ],
+     "suggested": [
+      "没有，我都找了一天了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 9,
+    "page": 86,
+    "page_offset": 16,
+    "pdf_page": 102
+   },
+   "grammar": "主谓谓语句",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "刘明工作忙吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "他工作很忙。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你知道哪个电影好看吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "这个电影________，很好看。"
+      }
+     ],
+     "suggested": [
+      "这个电影我看过，很好看。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "陈天中学习怎么样？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "他学习很好。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 10,
+    "page": 88,
+    "page_offset": 16,
+    "pdf_page": 104
+   },
+   "grammar": "选择问句“还是”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你吃________？"
+      },
+      {
+       "speaker": "B",
+       "text": "饺子，我觉得饺子比包子更好吃。"
+      }
+     ],
+     "suggested": [
+      "你吃饺子还是包子？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你想________？"
+      },
+      {
+       "speaker": "B",
+       "text": "打车吧，坐公交车没有打车快。"
+      }
+     ],
+     "suggested": [
+      "你想打车还是坐公交车？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你喝________？"
+      },
+      {
+       "speaker": "B",
+       "text": "奶茶吧，我觉得奶茶比茶和咖啡好喝。"
+      }
+     ],
+     "suggested": [
+      "你喝奶茶还是咖啡？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 10,
+    "page": 90,
+    "page_offset": 16,
+    "pdf_page": 106
+   },
+   "grammar": "固定格式“要/快/快要/就要……了”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "________，你别出去吃了。"
+      },
+      {
+       "speaker": "B",
+       "text": "那不好，小王还在饭馆等我呢。"
+      }
+     ],
+     "suggested": [
+      "饭快要做好了，你别出去吃了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "________，陈天中怎么还没来？"
+      },
+      {
+       "speaker": "B",
+       "text": "他说今天不舒服，不来上课了。"
+      }
+     ],
+     "suggested": [
+      "就要上课了，陈天中怎么还没来？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "儿子10号过生日，今天都7号了。"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊，________。（3天）"
+      }
+     ],
+     "suggested": [
+      "是啊，还有3天就要到了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 11,
+    "page": 95,
+    "page_offset": 16,
+    "pdf_page": 111
+   },
+   "grammar": "动态助词“着”（1）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你看见我的手机了吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "别找了，我________呢。"
+      }
+     ],
+     "suggested": [
+      "别找了，我拿着呢。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小雪回来了吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "回来了，在她的房间________呢。"
+      }
+     ],
+     "suggested": [
+      "回来了，在她的房间睡着呢。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "房间的门________，但是刘爷爷没在里边。"
+      },
+      {
+       "speaker": "B",
+       "text": "他出去了吧？我给他打个电话。"
+      }
+     ],
+     "suggested": [
+      "房间的门开着呢，但是刘爷爷没在里边。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 11,
+    "page": 99,
+    "page_offset": 16,
+    "pdf_page": 115
+   },
+   "grammar": "程度副词“最”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你来过这家饭馆吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "来过，这里的鱼做得________。"
+      }
+     ],
+     "suggested": [
+      "来过，这里的鱼做得最好吃。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你最想去哪儿旅游？"
+      },
+      {
+       "speaker": "B",
+       "text": "我________。"
+      }
+     ],
+     "suggested": [
+      "我最想去北京旅游。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你最喜欢什么颜色？"
+      },
+      {
+       "speaker": "B",
+       "text": "我________。"
+      }
+     ],
+     "suggested": [
+      "我最喜欢蓝色。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 4,
+    "page": 6,
+    "page_offset": 16,
+    "pdf_page": 22
+   },
+   "grammar": "兼语句（请/让/叫）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "明天我想请________来________。"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，我下班后去买点儿菜。"
+      }
+     ],
+     "suggested": [
+      "小王",
+      "家里吃饭"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "家月，王老师让________去________。"
+      },
+      {
+       "speaker": "B",
+       "text": "好的，我现在就去找她。"
+      }
+     ],
+     "suggested": [
+      "安妮",
+      "办公室"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小雪，你去哪儿？"
+      },
+      {
+       "speaker": "B",
+       "text": "我去超市。妈妈叫________。"
+      }
+     ],
+     "suggested": [
+      "我去超市。妈妈叫我去买点儿菜。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 11,
+    "page": 97,
+    "page_offset": 16,
+    "pdf_page": 113
+   },
+   "grammar": "动态助词“着”（2）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "安妮，你看见我了吗？我穿着________。"
+      },
+      {
+       "speaker": "B",
+       "text": "看见了，你快过来吧。"
+      }
+     ],
+     "suggested": [
+      "安妮，你看见我了吗？我穿着红色的衣服。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "外边________，你别出去跑步了。"
+      },
+      {
+       "speaker": "B",
+       "text": "好吧，那就在家运动运动。"
+      }
+     ],
+     "suggested": [
+      "外边下着雪呢，你别出去跑步了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小明，电视________？"
+      },
+      {
+       "speaker": "B",
+       "text": "没有，我们都没看电视。"
+      }
+     ],
+     "suggested": [
+      "小明，电视开着没有？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 12,
+    "page": 104,
+    "page_offset": 16,
+    "pdf_page": 120
+   },
+   "grammar": "比较句（4）“多了/得多”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "左边这块手表好看还是右边那块好看？"
+      },
+      {
+       "speaker": "B",
+       "text": "左边这块，但是它________。"
+      }
+     ],
+     "suggested": [
+      "左边这块，但是它比右边那块贵多了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "走，我请你喝咖啡。"
+      },
+      {
+       "speaker": "B",
+       "text": "喝奶茶吧，奶茶店________。我有点儿累，不想走太远。"
+      }
+     ],
+     "suggested": [
+      "喝奶茶吧，奶茶店比咖啡店近多了。我有点儿累，不想走太远。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "几年没见你女儿了，她个子很高了吧？"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊，个子________。"
+      }
+     ],
+     "suggested": [
+      "是啊，个子比小时候高多了。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 12,
+    "page": 106,
+    "page_offset": 16,
+    "pdf_page": 122
+   },
+   "grammar": "比较句（5）“比”+状态补语",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "家月，你今天来得真早！"
+      },
+      {
+       "speaker": "B",
+       "text": "老师，天中________，他去外面跑步了。"
+      }
+     ],
+     "suggested": [
+      "老师，天中比我来得还早，他去外面跑步了。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小明，你中午没吃饭吧？晚上吃得这么多！"
+      },
+      {
+       "speaker": "B",
+       "text": "多吗？您看看姐姐，她________。"
+      }
+     ],
+     "suggested": [
+      "多吗？您看看姐姐，她比我吃得多。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "一飞，这些汉字是外国人写的吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊！"
+      },
+      {
+       "speaker": "A",
+       "text": "真好看！我觉得________。"
+      }
+     ],
+     "suggested": [
+      "真好看！我觉得他写得比我好。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 12,
+    "page": 108,
+    "page_offset": 16,
+    "pdf_page": 124
+   },
+   "grammar": "比较句（6）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你们几个谁打篮球打得好？"
+      },
+      {
+       "speaker": "B",
+       "text": "李文，他________。"
+      }
+     ],
+     "suggested": [
+      "李文，他比我打得好。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你会做菜吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "会，但________，所以我更喜欢妈妈的菜。"
+      }
+     ],
+     "suggested": [
+      "会，但我比妈妈做得差多了，所以我更喜欢妈妈的菜。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你唱歌唱得怎么样？"
+      },
+      {
+       "speaker": "B",
+       "text": "还可以，但家月________。"
+      }
+     ],
+     "suggested": [
+      "还可以，但家月比我唱得好。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 13,
+    "page": 114,
+    "page_offset": 16,
+    "pdf_page": 130
+   },
+   "grammar": "双宾语句（2）“拿/送/卖给”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "我想送给________，她会喜欢吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "没问题，她的爱好就是读书。"
+      }
+     ],
+     "suggested": [
+      "我想送给她一本书，她会喜欢吗？"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "昨天过生日，爸爸送________。"
+      },
+      {
+       "speaker": "B",
+       "text": "我看看。这个手机很好啊！"
+      }
+     ],
+     "suggested": [
+      "昨天过生日，爸爸送给我一个手机。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小雪，你爸爸回来了吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "回来了，他还拿________。"
+      }
+     ],
+     "suggested": [
+      "回来了，他还拿给我一盒巧克力。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 13,
+    "page": 116,
+    "page_offset": 16,
+    "pdf_page": 132
+   },
+   "grammar": "比较句（7）数量短语",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天你是几点起床的？"
+      },
+      {
+       "speaker": "B",
+       "text": "七点半，比昨天早________。"
+      }
+     ],
+     "suggested": [
+      "七点半，比昨天早半个小时。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "这一课的汉字真多啊！"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊，比第十课多________。"
+      }
+     ],
+     "suggested": [
+      "是啊，比第十课多十个。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你比弟弟大几岁？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "我比弟弟大三岁。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 13,
+    "page": 118,
+    "page_offset": 16,
+    "pdf_page": 134
+   },
+   "grammar": "比较句（8）“一点儿/一些”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你觉得这条白色的裤子长不长？"
+      },
+      {
+       "speaker": "B",
+       "text": "________那条黑色的________，还是买那条吧。"
+      }
+     ],
+     "suggested": [
+      "这条白色的比",
+      "长一点儿"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "今天的苹果________昨天的________。"
+      },
+      {
+       "speaker": "B",
+       "text": "便宜的也很好吃。"
+      }
+     ],
+     "suggested": [
+      "比",
+      "便宜一点儿"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "姐姐的书和本子比我多，所以她的书包________。"
+      },
+      {
+       "speaker": "B",
+       "text": "也比你的书包贵一点儿。"
+      }
+     ],
+     "suggested": [
+      "姐姐的书和本子比我多，所以她的书包也比我的书包重一点儿。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 14,
+    "page": 123,
+    "page_offset": 16,
+    "pdf_page": 139
+   },
+   "grammar": "存现句（2）",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "楼下________，他说他是来找你的。"
+      },
+      {
+       "speaker": "B",
+       "text": "好，我下去看看。"
+      }
+     ],
+     "suggested": [
+      "楼下站着一个人，他说他是来找你的。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "本子上面写着什么？"
+      },
+      {
+       "speaker": "B",
+       "text": "________。"
+      }
+     ],
+     "suggested": [
+      "本子上面写着我的名字。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "天中，你的椅子上________，你认识他吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "不认识，我们过去问问他。"
+      }
+     ],
+     "suggested": [
+      "天中，你的椅子上坐着一个人，你认识他吗？"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 14,
+    "page": 125,
+    "page_offset": 16,
+    "pdf_page": 141
+   },
+   "grammar": "程度副词“多”",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你这本书________啊！"
+      },
+      {
+       "speaker": "B",
+       "text": "是很新，可能没人爱看吧。"
+      }
+     ],
+     "suggested": [
+      "你这本书多新啊！"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "你看，孩子们________啊！"
+      },
+      {
+       "speaker": "B",
+       "text": "是啊，他们最喜欢在外边玩了。"
+      }
+     ],
+     "suggested": [
+      "你看，孩子们玩得多高兴啊！"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "别买了，这块手表________！"
+      },
+      {
+       "speaker": "B",
+       "text": "没关系，你喜欢就买。"
+      }
+     ],
+     "suggested": [
+      "别买了，这块手表多贵啊！"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  },
+  {
+   "type": "complete_dialogue",
+   "grading": "open",
+   "source": {
+    "book": "新HSK教程 2",
+    "lesson": 14,
+    "page": 127,
+    "page_offset": 16,
+    "pdf_page": 143
+   },
+   "grammar": "复合趋向补语",
+   "items": [
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "小雪呢？她不去商场吗？"
+      },
+      {
+       "speaker": "B",
+       "text": "她早就________了，在楼下等我们呢。"
+      }
+     ],
+     "suggested": [
+      "她早就下去了，在楼下等我们呢。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "包里是什么东西，快________吧。"
+      },
+      {
+       "speaker": "B",
+       "text": "就是些吃的、喝的，还能有什么？"
+      }
+     ],
+     "suggested": [
+      "包里是什么东西，快拿出来吧。"
+     ],
+     "answer_source": "agent"
+    },
+    {
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "家月病了，我买了点儿药，现在给她________。"
+      },
+      {
+       "speaker": "B",
+       "text": "你等我一下，我跟你一起过去。"
+      }
+     ],
+     "suggested": [
+      "家月病了，我买了点儿药，现在给她送过去。"
+     ],
+     "answer_source": "agent"
+    }
+   ]
+  }
+ ],
+ "version": "4"
+}
