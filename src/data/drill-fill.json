@@ -1,0 +1,262 @@
+{
+ "version": "1",
+ "source": "HSK 3 mock tests (SayMei) — writing 61–65",
+ "note": "Old-format mock papers; sentences used as practice items only, not a simulation of the new exam.",
+ "items": [
+  {
+   "id": "f3-01",
+   "lv": 3,
+   "num": 61,
+   "before": "我",
+   "py": "kě",
+   "after": "了，想喝一点儿水。",
+   "answer": "渴",
+   "ar": "لقد عطشتُ، أريد أن أشرب قليلاً من الماء.",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 61
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-02",
+   "lv": 3,
+   "num": 62,
+   "before": "我已经吃",
+   "py": "bǎo",
+   "after": "了，不能再吃了。",
+   "answer": "饱",
+   "ar": "لقد شبعتُ، لا أستطيع الأكل أكثر.",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 62
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-03",
+   "lv": 3,
+   "num": 63,
+   "before": "我可以",
+   "py": "jiè",
+   "after": "一下你的笔吗？",
+   "answer": "借",
+   "ar": "هل يمكنني أن أستعير قلمك قليلاً؟",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 63
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-04",
+   "lv": 3,
+   "num": 64,
+   "before": "他",
+   "py": "gāng",
+   "after": "到家，外面就开始下雨了。",
+   "answer": "刚",
+   "ar": "وصل إلى البيت للتوّ، فبدأ المطر ينزل.",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 64
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-05",
+   "lv": 3,
+   "num": 65,
+   "before": "这个字我不认识，我去",
+   "py": "chá",
+   "after": "一下词典。",
+   "answer": "查",
+   "ar": "لا أعرف هذه الكلمة، سأبحث عنها في القاموس.",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 65
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-06",
+   "lv": 3,
+   "num": 61,
+   "before": "他住在我家",
+   "py": "lóu",
+   "after": "上，我们常常一起上班。",
+   "answer": "楼",
+   "ar": "يسكن في الطابق الأعلى من بيتنا، وكثيرًا ما نذهب للعمل معًا.",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 61
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-07",
+   "lv": 3,
+   "num": 62,
+   "before": "你说得太快了，请说",
+   "py": "màn",
+   "after": "一点儿。",
+   "answer": "慢",
+   "ar": "تتكلّم بسرعة كبيرة، تكلّم أبطأ قليلاً من فضلك.",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 62
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-08",
+   "lv": 3,
+   "num": 63,
+   "before": "这件衣服太",
+   "py": "jiù",
+   "after": "了，我想买一件新的。",
+   "answer": "旧",
+   "ar": "هذا الثوب قديم جدًا، أريد شراء واحد جديد.",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 63
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-09",
+   "lv": 3,
+   "num": 64,
+   "before": "外面很",
+   "py": "lěng",
+   "after": "，多穿一点儿衣服吧。",
+   "answer": "冷",
+   "ar": "الجو بارد في الخارج، ألبس ملابس أكثر.",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 64
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-10",
+   "lv": 3,
+   "num": 65,
+   "before": "这本书是我朋友",
+   "py": "sòng",
+   "after": "给我的。",
+   "answer": "送",
+   "ar": "هذا الكتاب أهداني إياه صديقي.",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 65
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-11",
+   "lv": 3,
+   "num": 61,
+   "before": "我还没吃午饭，现在很",
+   "py": "è",
+   "after": "。",
+   "answer": "饿",
+   "ar": "لم آكل الغداء بعد، أنا جائع جدًا الآن.",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 61
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-12",
+   "lv": 3,
+   "num": 62,
+   "before": "我家离学校很",
+   "py": "jìn",
+   "after": "，我每天走路去。",
+   "answer": "近",
+   "ar": "بيتي قريب جدًا من المدرسة، أذهب ماشيًا كل يوم.",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 62
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-13",
+   "lv": 3,
+   "num": 63,
+   "before": "出",
+   "py": "mén",
+   "after": "以前别忘了把灯关上。",
+   "answer": "门",
+   "ar": "لا تنسَ إطفاء النور قبل الخروج من الباب.",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 63
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-14",
+   "lv": 3,
+   "num": 64,
+   "before": "他最近吃得太多，比以前",
+   "py": "pàng",
+   "after": "了。",
+   "answer": "胖",
+   "ar": "يأكل كثيرًا مؤخرًا، صار أسمن من قبل.",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 64
+   },
+   "grading": "key",
+   "answer_source": "key"
+  },
+  {
+   "id": "f3-15",
+   "lv": 3,
+   "num": 65,
+   "before": "今天太",
+   "py": "rè",
+   "after": "了，我们开空调吧。",
+   "answer": "热",
+   "ar": "الجو حار جدًا اليوم، لنشغّل المكيف.",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 65
+   },
+   "grading": "key",
+   "answer_source": "key"
+  }
+ ]
+}
