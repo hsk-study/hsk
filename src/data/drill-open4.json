@@ -1,0 +1,313 @@
+{
+ "version": "1",
+ "source": "HSK 4 mock tests (SayMei) — writing 65–70; model answers page 21",
+ "note": "Open-ended tasks: the student writes their own sentence or essay. The model answer is the paper's own model answer, not ours.",
+ "items": [
+  {
+   "id": "w4-t-65",
+   "lv": 4,
+   "kind": "word",
+   "num": 65,
+   "word": "打扫",
+   "pos": "to clean",
+   "answer": "他正在打扫房间，房间变得很干净。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test.pdf",
+    "page": 11,
+    "item": 65,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-66",
+   "lv": 4,
+   "kind": "word",
+   "num": 66,
+   "word": "紧张",
+   "pos": "nervous",
+   "answer": "第一次参加面试，她紧张得一个字也说不出来。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test.pdf",
+    "page": 11,
+    "item": 66,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-67",
+   "lv": 4,
+   "kind": "word",
+   "num": 67,
+   "word": "钥匙",
+   "pos": "key",
+   "answer": "我找了半天，终于在包里找到了家里的钥匙。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test.pdf",
+    "page": 11,
+    "item": 67,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-68",
+   "lv": 4,
+   "kind": "word",
+   "num": 68,
+   "word": "干杯",
+   "pos": "to drink a toast",
+   "answer": "今天是小王的生日，大家一起举起杯子干杯。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test.pdf",
+    "page": 12,
+    "item": 68,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-69",
+   "lv": 4,
+   "kind": "word",
+   "num": 69,
+   "word": "精彩",
+   "pos": "wonderful",
+   "answer": "演出结束了，大家都觉得非常精彩。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test.pdf",
+    "page": 12,
+    "item": 69,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-2-65",
+   "lv": 4,
+   "kind": "word",
+   "num": 65,
+   "word": "修理",
+   "pos": "to repair",
+   "answer": "他的自行车坏了，他正在自己修理。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-2.pdf",
+    "page": 11,
+    "item": 65,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-2-66",
+   "lv": 4,
+   "kind": "word",
+   "num": 66,
+   "word": "寄",
+   "pos": "to mail",
+   "answer": "她把生日礼物寄给了住在国外的朋友。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-2.pdf",
+    "page": 11,
+    "item": 66,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-2-67",
+   "lv": 4,
+   "kind": "word",
+   "num": 67,
+   "word": "照顾",
+   "pos": "to look after",
+   "answer": "妈妈感冒了，儿子在家照顾她。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-2.pdf",
+    "page": 12,
+    "item": 67,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-2-68",
+   "lv": 4,
+   "kind": "word",
+   "num": 68,
+   "word": "排队",
+   "pos": "to queue",
+   "answer": "这部电影很受欢迎，大家都在排队买票。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-2.pdf",
+    "page": 12,
+    "item": 68,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-2-69",
+   "lv": 4,
+   "kind": "word",
+   "num": 69,
+   "word": "镜子",
+   "pos": "mirror",
+   "answer": "她戴着新帽子，站在镜子前面看了又看。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-2.pdf",
+    "page": 12,
+    "item": 69,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-3-65",
+   "lv": 4,
+   "kind": "word",
+   "num": 65,
+   "word": "陪",
+   "pos": "to accompany",
+   "answer": "孙子陪爷爷在公园里散步。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-3.pdf",
+    "page": 11,
+    "item": 65,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-3-66",
+   "lv": 4,
+   "kind": "word",
+   "num": 66,
+   "word": "尝",
+   "pos": "to taste",
+   "answer": "她尝了一块西瓜，觉得特别甜。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-3.pdf",
+    "page": 11,
+    "item": 66,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-3-67",
+   "lv": 4,
+   "kind": "word",
+   "num": 67,
+   "word": "打针",
+   "pos": "to get an injection",
+   "answer": "小男孩打针的时候一点儿也没哭。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-3.pdf",
+    "page": 12,
+    "item": 67,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-3-68",
+   "lv": 4,
+   "kind": "word",
+   "num": 68,
+   "word": "抱",
+   "pos": "to hold in arms",
+   "answer": "妈妈抱着刚出生的孩子，笑得很开心。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-3.pdf",
+    "page": 12,
+    "item": 68,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-3-69",
+   "lv": 4,
+   "kind": "word",
+   "num": 69,
+   "word": "堵车",
+   "pos": "traffic jam",
+   "answer": "早上堵车很厉害，他只好在车里等着。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-3.pdf",
+    "page": 12,
+    "item": 69,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-70",
+   "lv": 4,
+   "kind": "essay",
+   "num": 70,
+   "word": "介绍一个对你影响很大的习惯",
+   "pos": "a habit that has had a big influence on you",
+   "answer": "对我影响很大的一个习惯是早睡早起。以前我总是很晚才睡，上班常常迟到，做事也没有力气。两年前，我开始每天十一点以前睡觉，早上六点起床，先跑步半个小时。刚开始很难坚持，后来就习惯了。现在我每天都觉得很轻松，身体也更健康了，做事也更自信了。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test.pdf",
+    "page": 12,
+    "item": 70,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-2-70",
+   "lv": 4,
+   "kind": "essay",
+   "num": 70,
+   "word": "介绍你最近学做的一件事",
+   "pos": "something you have recently learned to do",
+   "answer": "最近我学着包饺子。以前我只会吃饺子，从来没自己做过。上个月，一个中国朋友来我家，教我怎么准备肉和菜，又教我怎么把饺子包得好看。刚开始，我包的饺子总是破，做的时候很多都开了。后来我每个周末都练习，现在已经包得又快又好了。上周我请同事来家里吃饺子，大家都说很好吃，我心里特别高兴。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-2.pdf",
+    "page": 13,
+    "item": 70,
+    "model_page": 21
+   }
+  },
+  {
+   "id": "w4-t-3-70",
+   "lv": 4,
+   "kind": "essay",
+   "num": 70,
+   "word": "谈谈你压力大的时候怎么放松自己",
+   "pos": "how you relax when you are under pressure",
+   "answer": "工作压力大的时候，我一般用两个办法放松自己。第一是做饭。我会去市场买些新鲜的菜，回家慢慢做一顿好吃的晚饭，做饭的时候什么都不用想。第二是给老朋友打电话，跟他们聊聊最近的生活，心情就会好很多。我觉得，压力大的时候不要只是着急，做一件让自己开心的事，问题往往没有想的那么难。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk4-mock-test-3.pdf",
+    "page": 13,
+    "item": 70,
+    "model_page": 21
+   }
+  }
+ ]
+}

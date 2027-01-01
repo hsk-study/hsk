@@ -1,0 +1,247 @@
+{
+ "version": "1",
+ "source": "HSK 3 mock tests (SayMei) — writing 66–70, model answers page 22",
+ "note": "Open-ended: the student writes their own sentence. The model answer is the paper's own model answer, not ours.",
+ "items": [
+  {
+   "id": "o3-01",
+   "lv": 3,
+   "num": 66,
+   "word": "打算",
+   "pos": "to plan (verb)",
+   "answer": "我打算明年去中国学习汉语。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 66,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-02",
+   "lv": 3,
+   "num": 67,
+   "word": "参加",
+   "pos": "to take part in (verb)",
+   "answer": "这个周末我要参加朋友的生日晚会。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 67,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-03",
+   "lv": 3,
+   "num": 68,
+   "word": "干净",
+   "pos": "clean (adjective)",
+   "answer": "他的房间每天都很干净。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 68,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-04",
+   "lv": 3,
+   "num": 69,
+   "word": "季节",
+   "pos": "season (noun)",
+   "answer": "秋天是我最喜欢的季节。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 69,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-05",
+   "lv": 3,
+   "num": 70,
+   "word": "双",
+   "pos": "pair (measure word)",
+   "answer": "我想买一双新鞋。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test.pdf",
+    "page": 11,
+    "item": 70,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-06",
+   "lv": 3,
+   "num": 66,
+   "word": "一边",
+   "pos": "while; at the same time (adverb)",
+   "answer": "他喜欢一边听音乐一边做作业。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 66,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-07",
+   "lv": 3,
+   "num": 67,
+   "word": "担心",
+   "pos": "to worry (verb)",
+   "answer": "别担心，我会照顾好自己的。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 67,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-08",
+   "lv": 3,
+   "num": 68,
+   "word": "记得",
+   "pos": "to remember (verb)",
+   "answer": "你还记得我们第一次见面的地方吗？",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 68,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-09",
+   "lv": 3,
+   "num": 69,
+   "word": "有名",
+   "pos": "famous (adjective)",
+   "answer": "这家饭馆在我们这儿很有名。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 69,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-10",
+   "lv": 3,
+   "num": 70,
+   "word": "条",
+   "pos": "measure word for long, thin things",
+   "answer": "我昨天买了一条新裙子。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-2.pdf",
+    "page": 11,
+    "item": 70,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-11",
+   "lv": 3,
+   "num": 66,
+   "word": "经常",
+   "pos": "often (adverb)",
+   "answer": "我经常和朋友一起打篮球。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 66,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-12",
+   "lv": 3,
+   "num": 67,
+   "word": "完成",
+   "pos": "to finish; to complete (verb)",
+   "answer": "我已经完成了今天的作业。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 67,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-13",
+   "lv": 3,
+   "num": 68,
+   "word": "影响",
+   "pos": "to affect (verb)",
+   "answer": "晚上看手机会影响睡觉。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 68,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-14",
+   "lv": 3,
+   "num": 69,
+   "word": "被",
+   "pos": "marks the passive; by",
+   "answer": "我的蛋糕被弟弟吃了。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 69,
+    "model_page": 22
+   }
+  },
+  {
+   "id": "o3-15",
+   "lv": 3,
+   "num": 70,
+   "word": "本",
+   "pos": "measure word for books",
+   "answer": "我昨天看完了一本很有意思的书。",
+   "grading": "open",
+   "answer_source": "source_model",
+   "src": {
+    "file": "hsk3-mock-test-3.pdf",
+    "page": 11,
+    "item": 70,
+    "model_page": 22
+   }
+  }
+ ]
+}
