@@ -1,4 +1,4 @@
-const CACHE = 'hsk-v228';
+const CACHE = 'hsk-v229';
 const SHELL = ['./', './index.html', './app-v225.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
 
 self.addEventListener('install', (event) => {
