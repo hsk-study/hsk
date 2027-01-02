@@ -1,5 +1,9 @@
-const CACHE = 'hsk-v293';
-const SHELL = ['./', './index.html', './app-v292.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+const CACHE = 'hsk-v294';
+const SHELL = ['./', './index.html', './app-v293.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+
+
+
+
 
 
 
@@ -11,9 +15,17 @@ self.addEventListener('install', (event) => {
 
 
 
+
+
+
+
 self.addEventListener('activate', (event) => {
     event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
+
+
+
+
 
 
 
@@ -28,17 +40,13 @@ self.addEventListener('fetch', (event) => {
 
 
 
+
+
+
+
     // فهرس الصوت بيتغيّر مع كل دفعة جديدة — نجرّبه من الشبكة الأول وبنخزنه للطوارئ.
     if (/\/audio[-.]index3?\.json$/.test(url.pathname)) {
         event.respondWith(
             fetch(new Request(url.href, { cache: "no-store" })).then((response) => {
                 if (response.status === 200) {
                     const copy = response.clone();
-                    caches.open(CACHE).then((c) => c.put(url.pathname, copy)).catch(() => {});
-                }
-                return response;
-            }).catch(() => caches.match(url.pathname, { ignoreVary: true }))
-        );
-        return;
-    }
-
