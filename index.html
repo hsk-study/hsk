@@ -30,7 +30,25 @@
     } catch (e) {}
 </script>
 <script src="./hsk-auth.js"></script>
-<script src="./app-v314.js" defer></script>
+<script>
+    // data tables load first (one payload), then the app boots; the app degrades to empty tables if this fails
+    window.__D = {};
+    (function () {
+        var done = false;
+        function boot() {
+            if (done) return; done = true;
+            var s = document.createElement('script');
+            s.src = './app-v315.js';
+            document.body.appendChild(s);
+        }
+        fetch('./hskdata.json', { cache: 'force-cache' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (j) { if (j) window.__D = j; })
+            .catch(function () {})
+            .then(boot);
+        setTimeout(boot, 8000);
+    })();
+</script>
 </body>
 </html>
 

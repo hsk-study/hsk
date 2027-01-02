@@ -1,5 +1,5 @@
-const CACHE = 'hsk-v315';
-const SHELL = ['./', './index.html', './app-v314.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+const CACHE = 'hsk-v316';
+const SHELL = ['./hskdata.json', './', './index.html', './app-v315.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
 
 
 
