@@ -1,5 +1,5 @@
-const CACHE = 'hsk-v268';
-const SHELL = ['./', './index.html', './app-v268.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+const CACHE = 'hsk-v270';
+const SHELL = ['./', './index.html', './app-v270.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
 
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
