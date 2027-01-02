@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>خطتك لـ HSK في ٤ شهور</title>
+<meta name="description" content="أربعة مستويات في أربعة شهور، ساعة كل يوم." />
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="theme-color" id="theme-color" content="#F3EBDC" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="HSK" />
+<link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="./icon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="./icon-48.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div id="root"></div>
+<script>
+    // theme colour follows the saved theme, before first paint
+    try {
+        var s = JSON.parse(localStorage.getItem('hsk-settings-v1') || '{}');
+        var map = { paper: '#F3EBDC', ink: '#16120F', jade: '#E6EFEA', porcelain: '#9A2F22' };
+        var c = map[s.theme];
+        if (c) document.getElementById('theme-color').setAttribute('content', c);
+        if (s.theme) document.documentElement.setAttribute('data-theme', s.theme);
+        if (s.lang) { document.documentElement.setAttribute('lang', s.lang === 'zh' ? 'zh-Hans' : s.lang); document.documentElement.setAttribute('dir', s.lang === 'ar' ? 'rtl' : 'ltr'); }
+    } catch (e) {}
+</script>
+<script src="./hsk-auth.js"></script>
+<script>
+    // data tables load first (one payload), then the app boots; the app degrades to empty tables if this fails
+    window.__D = {};
+    (function () {
+        var done = false;
+        function boot() {
+            if (done) return; done = true;
+            var s = document.createElement('script');
+            s.src = './app-v316.js';
+            document.body.appendChild(s);
+        }
+        fetch('./hskdata.json?v=316', { cache: 'no-store' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (j) { if (j) window.__D = j; })
+            .catch(function () {})
+            .then(boot);
+        setTimeout(boot, 8000);
+    })();
+</script>
+</body>
+</html>
+
