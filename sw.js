@@ -1,5 +1,13 @@
-const CACHE = 'hsk-v294';
-const SHELL = ['./', './index.html', './app-v293.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+const CACHE = 'hsk-v295';
+const SHELL = ['./', './index.html', './app-v294.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+
+
+
+
+
+
+
+
 
 
 
@@ -19,9 +27,25 @@ self.addEventListener('install', (event) => {
 
 
 
+
+
+
+
+
+
+
+
 self.addEventListener('activate', (event) => {
     event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
+
+
+
+
+
+
+
+
 
 
 
@@ -34,19 +58,3 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
     const request = event.request;
     if (request.method !== 'GET') return;
-    const url = new URL(request.url);
-    if (url.origin !== location.origin) return; // books, videos, Drive: leave them to the network
-
-
-
-
-
-
-
-
-    // فهرس الصوت بيتغيّر مع كل دفعة جديدة — نجرّبه من الشبكة الأول وبنخزنه للطوارئ.
-    if (/\/audio[-.]index3?\.json$/.test(url.pathname)) {
-        event.respondWith(
-            fetch(new Request(url.href, { cache: "no-store" })).then((response) => {
-                if (response.status === 200) {
-                    const copy = response.clone();
