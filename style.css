@@ -35,3 +35,15 @@ html,body,#root{margin:0;min-height:100%}body{background:var(--ds-page)}:root{--
   .hsk-tg-word{grid-template-columns:auto auto 1fr;gap:6px}
   .hsk-tg-wpos{grid-column:3;opacity:.45}
 }
+.hsk-tg-gtitle{margin:2px 0 4px;font-size:.86rem;font-weight:600;line-height:1.55}
+@media (max-width:400px){
+  .hsk-tg-head{gap:8px}
+  .hsk-tg-seal{width:38px;height:38px;font-size:17px}
+  .hsk-tg-title{font-size:1.05rem}
+  .hsk-tg-zh{font-size:1rem}
+  .hsk-tg-word{grid-template-columns:auto 1fr;grid-template-areas:"zh pos" "py py" "ar ar";gap:2px 8px;padding:8px 10px}
+  .hsk-tg-wzh{grid-area:zh}
+  .hsk-tg-wpos{grid-area:pos;justify-self:end}
+  .hsk-tg-wpy{grid-area:py}
+  .hsk-tg-war{grid-area:ar}
+}
