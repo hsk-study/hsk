@@ -1,5 +1,7 @@
-const CACHE = 'hsk-v292';
-const SHELL = ['./', './index.html', './app-v291.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+const CACHE = 'hsk-v293';
+const SHELL = ['./', './index.html', './app-v292.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './icon-180.png'];
+
+
 
 
 self.addEventListener('install', (event) => {
@@ -7,9 +9,13 @@ self.addEventListener('install', (event) => {
 });
 
 
+
+
 self.addEventListener('activate', (event) => {
     event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
+
+
 
 
 // Network first, so a new deploy shows up on the next load; the cache is only the offline fallback.
@@ -18,6 +24,8 @@ self.addEventListener('fetch', (event) => {
     if (request.method !== 'GET') return;
     const url = new URL(request.url);
     if (url.origin !== location.origin) return; // books, videos, Drive: leave them to the network
+
+
 
 
     // فهرس الصوت بيتغيّر مع كل دفعة جديدة — نجرّبه من الشبكة الأول وبنخزنه للطوارئ.
@@ -34,8 +42,3 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-
-    // الحزم ثابتة ومش بتتغير — نخدمها من الكاش، وأول تشغيل بيحمّلها ويخزنها.
-    // بنتجاهل الـRange عشان الكاش بيخزن الرد الكامل (206 مش بينفع يتخزن).
-    if (/\/audio-\d+\.pack$/.test(url.pathname)) {
-        event.respondWith(
